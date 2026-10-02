@@ -1,9 +1,0 @@
-Private;Private Employee;Non-Government;*
-Self-emp-not-inc;Self-Employed;Non-Government;*
-Self-emp-inc;Self-Employed;Non-Government;*
-Federal-gov;Government Employee;Government;*
-State-gov;Government Employee;Government;*
-Local-gov;Government Employee;Government;*
-Without-pay;Not-in-Labor-Force;Unemployed;*
-Never-worked;Not-in-Labor-Force;Unemployed;*
-?;Other;Other;*
