@@ -1,0 +1,1551 @@
+,sex,age,race,marital-status,education,native-country,workclass,occupation,salary-class
+0,Male,39 ~ 59,White,Never-married,Bachelors,United-States,State-gov,Adm-clerical,<=50K
+1,Male,50 ~ 81,White,Married-civ-spouse,Bachelors,United-States,Self-emp-not-inc,Exec-managerial,<=50K
+2,Male,32 ~ 38,White,Divorced,HS-grad,United-States,Private,Handlers-cleaners & Sales,<=50K
+3,Male,44 ~ 53,Black,Married-civ-spouse,11th,United-States,Private,Handlers-cleaners,<=50K
+4,Female,28 ~ 35,Black,Married-civ-spouse,Bachelors,Cuba & United-States,Private,Machine-op-inspct & Prof-specialty,<=50K
+5,Female,37 ~ 58,White,Married-civ-spouse,Masters,United-States,Private & Self-emp-inc,Exec-managerial & Sales,<=50K
+6,Female,49 ~ 78,Black,Married-spouse-absent & Widowed,9th,Jamaica & United-States,Private,Other-service,<=50K
+7,Male,36 ~ 52,White,Married-civ-spouse,HS-grad,United-States,Self-emp-not-inc,Exec-managerial,>50K
+8,Female,28 ~ 31,White,Never-married,Masters,United-States,Private,Prof-specialty,>50K
+9,Male,42,White,Married-civ-spouse,Bachelors,United-States,Private,Exec-managerial,>50K
+10,Male,31 ~ 37,Black,Married-civ-spouse,Some-college,United-States,Private,Exec-managerial & Sales,>50K
+11,Male,30 ~ 35,Asian-Pac-Islander,Married-civ-spouse,Bachelors,India & Taiwan,Private & State-gov,Prof-specialty,>50K
+12,Female,23 ~ 25,Amer-Indian-Eskimo & White,Never-married,Bachelors,United-States,Private,Adm-clerical,<=50K
+13,Male,23 ~ 32,Black,Never-married,Assoc-acdm,United-States,Private,Sales,<=50K
+14,Male,23 ~ 34,Amer-Indian-Eskimo & White,Married-civ-spouse,7th-8th,Mexico,Private,Transport-moving,<=50K
+15,Male,17 ~ 25,White,Never-married,HS-grad,United-States,Self-emp-not-inc,Farming-fishing,<=50K
+16,Male,32 ~ 48,White,Never-married,HS-grad,Puerto-Rico & United-States,Private,Machine-op-inspct,<=50K
+17,Male,38,White,Married-civ-spouse,11th,United-States,Private,Sales,<=50K
+18,Female,43 ~ 57,White,Divorced,Masters,United-States,Self-emp-not-inc & State-gov,Exec-managerial,>50K
+19,Male,36 ~ 40,White,Married-civ-spouse,Doctorate,United-States,Private,Prof-specialty,>50K
+20,Female & Male,54 ~ 55,Black,Divorced & Separated,HS-grad,United-States,Private,Other-service,<=50K
+21,Male,35 ~ 45,Black,Married-civ-spouse,9th,United-States,Federal-gov,Adm-clerical & Farming-fishing,<=50K
+22,Male,43 ~ 55,White,Married-civ-spouse,11th,United-States,Private,Transport-moving,<=50K
+23,Female,59 ~ 71,White,Divorced,HS-grad,United-States,Private,Tech-support,<=50K
+24,Male,39 ~ 56,White,Married-civ-spouse,Bachelors,United-States,Local-gov,Tech-support,>50K
+25,Male,19,White,Never-married,HS-grad,United-States,Private & Self-emp-not-inc,Craft-repair,<=50K
+26,Male,37 ~ 39,White,Divorced,HS-grad,United-States,Private,Exec-managerial,<=50K
+27,Male,49 ~ 51,White,Married-civ-spouse,HS-grad,United-States,Private,Craft-repair,<=50K
+28,Male,23,White,Never-married,Assoc-acdm,Poland & United-States,Local-gov,Farming-fishing & Protective-serv,<=50K
+29,Male,20 ~ 24,Black,Never-married,Some-college,United-States,Private,Exec-managerial & Sales,<=50K
+30,Male,43 ~ 45,White,Divorced,Bachelors,United-States,Private,Exec-managerial,<=50K
+31,Male,30 ~ 38,White,Married-civ-spouse,Some-college,United-States,Federal-gov,Adm-clerical,<=50K
+32,Male,22 ~ 35,Black,Married-civ-spouse,Some-college,United-States,Federal-gov & State-gov,Adm-clerical & Other-service,<=50K
+33,Male,32 ~ 48,White,Never-married,11th,Puerto-Rico & United-States,Private,Machine-op-inspct,<=50K
+34,Male,21 ~ 24,White,Never-married,Some-college,United-States,Private,Machine-op-inspct,<=50K
+35,Female,19 ~ 27,White,Married-AF-spouse & Married-civ-spouse,HS-grad,United-States,Private,Adm-clerical,<=50K
+36,Male,48 ~ 75,White,Married-civ-spouse,Assoc-acdm,United-States,Self-emp-not-inc,Prof-specialty,<=50K
+37,Male,31 ~ 32,White,Married-civ-spouse,9th,United-States,Private,Machine-op-inspct,<=50K
+38,Male,53 ~ 88,White,Married-civ-spouse,Bachelors,United-States,Self-emp-not-inc,Prof-specialty,<=50K
+39,Male,24 ~ 28,White,Married-civ-spouse,Bachelors,United-States,Private,Tech-support,<=50K
+40,Female,38 ~ 49,White,Divorced & Separated,HS-grad,United-States,Private,Adm-clerical,<=50K
+41,Male,25 ~ 26,White,Never-married,HS-grad,United-States,Private,Handlers-cleaners,<=50K
+42,Male,57 ~ 70,Black,Married-civ-spouse,Bachelors,United-States,Federal-gov,Adm-clerical & Prof-specialty,>50K
+43,Male,53,White,Married-civ-spouse,HS-grad,United-States,Private,Machine-op-inspct & Tech-support,<=50K
+44,Female,44 ~ 45,White,Divorced,Masters,United-States,Private,Exec-managerial & Handlers-cleaners,<=50K
+45,Male,41 ~ 43,White,Married-civ-spouse,Assoc-voc,United-States,State-gov,Craft-repair & Prof-specialty,<=50K
+46,Male,29 ~ 32,White,Never-married,Assoc-voc,United-States,Private,Machine-op-inspct & Prof-specialty,<=50K
+47,Female,25 ~ 29,Other & White,Married-civ-spouse,Some-college,United-States,Private & Self-emp-inc,Exec-managerial & Sales,<=50K
+48,Female,47 ~ 50,White,Married-civ-spouse,Prof-school,Honduras & United-States,Private,Prof-specialty,>50K
+49,Male,48 ~ 50,White,Divorced,Bachelors,United-States,Federal-gov,Exec-managerial,>50K
+50,Male,46 ~ 47,White,Divorced,HS-grad,United-States,Self-emp-inc & Self-emp-not-inc,Exec-managerial,<=50K
+51,Male,43,White,Married-civ-spouse,Some-college,United-States,Private,Machine-op-inspct & Tech-support,>50K
+52,Male,46 ~ 52,White,Married-civ-spouse,5th-6th,Mexico,Private,Machine-op-inspct,<=50K
+53,Male,35 ~ 59,White,Married-civ-spouse,Assoc-voc,Puerto-Rico & United-States,Private,Other-service,<=50K
+54,Male,40 ~ 41,White,Married-civ-spouse,HS-grad,United-States,Private,Adm-clerical,<=50K
+55,Male,29 ~ 30,White,Married-civ-spouse,HS-grad,United-States,Private,Machine-op-inspct & Tech-support,<=50K
+56,Male,30,White,Married-civ-spouse,Bachelors,United-States,Private,Sales,<=50K
+57,Male,48 ~ 50,White,Married-civ-spouse,HS-grad,United-States,Private,Transport-moving,<=50K
+58,Male,42,White,Married-civ-spouse,Doctorate,United-States,Private,Prof-specialty,>50K
+59,Male,29,White,Divorced & Never-married,Some-college,United-States,Private,Tech-support,<=50K
+60,Male,36,White,Married-civ-spouse,HS-grad,United-States,Private,Craft-repair & Sales,<=50K
+61,Female,28 ~ 31,White,Divorced,Some-college,United-States,Local-gov & Private,Adm-clerical,<=50K
+62,Female,53,White,Married-civ-spouse,HS-grad,United-States,Private,Adm-clerical,>50K
+63,Male,49,White,Married-civ-spouse,Some-college,United-States,Self-emp-inc,Exec-managerial,>50K
+64,Male,19 ~ 31,White,Never-married,Some-college,United-States,Private,Prof-specialty,<=50K
+65,Female,24 ~ 31,Black,Never-married & Separated,Bachelors,United-States,Private,Handlers-cleaners & Sales,<=50K
+66,Male,29 ~ 38,White,Married-civ-spouse,Bachelors,United-States,Self-emp-not-inc,Sales,>50K
+67,Male,23 ~ 25,White,Never-married,Some-college,United-States,Private,Machine-op-inspct,<=50K
+68,Male,67 ~ 79,White,Married-civ-spouse,Some-college,United-States,Private,Prof-specialty,<=50K
+69,Male,27 ~ 28,White,Never-married,HS-grad,Mexico,Private,Other-service,<=50K
+70,Male,40 ~ 41,White,Married-civ-spouse,Assoc-acdm,United-States,Private,Adm-clerical,<=50K
+71,Female,18 ~ 23,White,Never-married,11th,United-States,Private,Other-service,<=50K
+72,Male,31 ~ 54,White,Married-civ-spouse,7th-8th,United-States,Local-gov,Farming-fishing,<=50K
+73,Male,17 ~ 18,White,Never-married,HS-grad,United-States,Private,Sales,<=50K
+74,Male,47 ~ 52,White,Married-civ-spouse,Bachelors,Cuba & United-States,Private,Other-service,<=50K
+75,Female,46 ~ 47,White,Married-civ-spouse,HS-grad,United-States,Private,Exec-managerial & Other-service,<=50K
+76,Male,59 ~ 65,White,Married-civ-spouse,HS-grad,United-States,Private,Sales,<=50K
+77,Female,44 ~ 46,White,Divorced,HS-grad,United-States,Private,Craft-repair,>50K
+78,Female,50 ~ 53,White,Divorced,HS-grad,United-States,Private,Sales,<=50K
+79,Male,41 ~ 49,White,Married-civ-spouse,HS-grad,United-States,Local-gov,Protective-serv,>50K
+80,Male,33 ~ 36,White,Married-civ-spouse,Masters,United-States,Private,Prof-specialty,<=50K
+81,Male,21 ~ 30,White,Never-married,9th,United-States,Private,Sales,<=50K
+82,Female,43 ~ 52,White,Divorced & Never-married,Doctorate,United-States,Federal-gov & Local-gov,Adm-clerical & Prof-specialty,>50K
+83,Male,57 ~ 59,White,Married-civ-spouse,Assoc-voc,United-States,Private,Prof-specialty,<=50K
+84,Female,32 ~ 37,White,Divorced,Some-college,United-States,Private,Craft-repair & Machine-op-inspct,<=50K
+85,Female,28 ~ 33,Black,Divorced,Some-college,United-States,Federal-gov & Private,Craft-repair & Machine-op-inspct,<=50K
+86,Male,34,White,Married-civ-spouse,Bachelors,United-States,Local-gov,Protective-serv,>50K
+87,Male,27 ~ 29,White,Never-married,Some-college,United-States,Local-gov,Handlers-cleaners & Prof-specialty,<=50K
+88,Male,44 ~ 48,White,Married-civ-spouse,Doctorate,United-States,Self-emp-not-inc,Prof-specialty,>50K
+89,Male,37,White,Married-civ-spouse,Some-college,United-States,Private,Sales,>50K
+90,Female,48,White,Divorced,Assoc-acdm,England & United-States,Private,Exec-managerial,<=50K
+91,Male,29 ~ 32,Black,Never-married,HS-grad,United-States,Federal-gov,Armed-Forces & Other-service,<=50K
+92,Male,64 ~ 76,White,Married-civ-spouse,Masters,United-States,Private,Exec-managerial,>50K
+93,Male,44 ~ 45,White,Married-civ-spouse,Bachelors,United-States,Private,Exec-managerial,>50K
+94,Female,45 ~ 47,White,Never-married,Masters,United-States,Private & Self-emp-not-inc,Prof-specialty,<=50K
+95,Female,20 ~ 24,White,Never-married,Some-college,United-States,Private,Tech-support,<=50K
+96,Male,28 ~ 29,White,Never-married,HS-grad,United-States,Private,Craft-repair,<=50K
+97,Male,28 ~ 32,White,Married-civ-spouse,HS-grad,United-States,Self-emp-inc,Craft-repair,>50K
+98,Male,30 ~ 39,White,Never-married,11th,United-States,Private,Handlers-cleaners,<=50K
+99,Female,23 ~ 31,White,Never-married,HS-grad,United-States,Local-gov,Adm-clerical & Prof-specialty,<=50K
+100,Male,31 ~ 42,White,Married-civ-spouse,HS-grad,United-States,Private,Handlers-cleaners,<=50K
+101,Male,24 ~ 27,White,Never-married,Bachelors,United-States,Private,Sales,<=50K
+102,Male,38 ~ 39,White,Married-civ-spouse,Prof-school,United-States,Private,Prof-specialty,>50K
+103,Male,27 ~ 56,White,Married-civ-spouse,HS-grad,Canada & United-States,Private & Self-emp-not-inc,Other-service,>50K
+104,Female,28 ~ 69,White,Married-civ-spouse,Some-college,United-States,Private,Sales,<=50K
+105,Female,36 ~ 69,White,Never-married,HS-grad,United-States,Private,Machine-op-inspct,<=50K
+106,Male,51 ~ 53,White,Married-civ-spouse,9th,United-States,Private,Handlers-cleaners,<=50K
+107,Male,56 ~ 61,White,Married-civ-spouse,Some-college,United-States,Self-emp-inc,Sales,<=50K
+108,Male,49 ~ 54,Black,Married-civ-spouse,Assoc-voc,United-States,Local-gov,Craft-repair & Transport-moving,>50K
+109,Male,55 ~ 57,White,Married-civ-spouse,Some-college,United-States,Private,Sales,<=50K
+110,Male,22,White,Never-married,HS-grad,United-States,Private & Self-emp-inc,Craft-repair,<=50K
+111,Female,21 ~ 31,White,Never-married,Some-college,United-States,Private,Other-service,<=50K
+112,Male,40,White,Married-civ-spouse,Bachelors,United-States,Private,Exec-managerial,<=50K
+113,Male,19 ~ 30,Black,Never-married,Bachelors,Germany & Haiti,Private,Exec-managerial & Sales,<=50K
+114,Male,29 ~ 69,White,Married-civ-spouse,Bachelors,United-States,State-gov,Prof-specialty,>50K
+115,Male,19 ~ 24,Black,Never-married,Some-college,United-States,Private,Other-service,<=50K
+116,Female,46 ~ 47,White,Married-civ-spouse,Bachelors,United-States,Private,Exec-managerial & Other-service,>50K
+117,Female,19 ~ 20,White,Never-married,Some-college,United-States,Private,Adm-clerical,<=50K
+118,Male,31 ~ 46,White,Married-civ-spouse,Assoc-acdm,United-States,Private,Adm-clerical,>50K
+119,Male,35 ~ 39,White,Divorced,Some-college,United-States,Private,Craft-repair,<=50K
+120,Female,23 ~ 28,White,Never-married,Assoc-acdm,United-States,Private,Sales,<=50K
+121,Female,23 ~ 24,White,Never-married,HS-grad,United-States,Private,Other-service,<=50K
+122,Male,38 ~ 43,White,Married-civ-spouse,HS-grad,United-States,Self-emp-not-inc,Craft-repair,<=50K
+123,Male,37,White,Married-civ-spouse,Bachelors,United-States,Private,Sales,<=50K
+124,Female,45 ~ 46,Black & White,Divorced,Assoc-acdm,United-States,Federal-gov & Private,Tech-support,<=50K
+125,Male,38 ~ 41,White,Married-civ-spouse,Masters,Iran & United-States,Federal-gov,Prof-specialty,>50K
+126,Male,26 ~ 43,White,Married-civ-spouse,HS-grad,United-States,Self-emp-not-inc,Craft-repair,<=50K
+127,Female,19 ~ 27,White,Married-AF-spouse & Married-civ-spouse,Assoc-voc,United-States,Private,Adm-clerical,<=50K
+128,Male,17 ~ 20,White,Never-married,Some-college,United-States,Private,Sales,<=50K
+129,Male,29 ~ 49,Asian-Pac-Islander,Married-civ-spouse,Some-college,United-States,Private,Craft-repair,>50K
+130,Male,45 ~ 61,White,Married-civ-spouse,HS-grad,United-States,Self-emp-inc,Craft-repair,<=50K
+131,Female,27,White,Married-spouse-absent & Never-married,Some-college,United-States,Private,Sales,<=50K
+132,Male,17 ~ 19,White,Never-married,Some-college,Mexico,Private,Other-service,<=50K
+133,Female,45 ~ 47,White,Never-married,Assoc-voc,United-States,Private & Self-emp-not-inc,Prof-specialty,>50K
+134,Male,46 ~ 70,White,Never-married,Some-college,United-States,Private,Tech-support,<=50K
+135,Female,22 ~ 31,Black,Never-married,HS-grad,United-States,Private & State-gov,Protective-serv & Transport-moving,<=50K
+136,Male,22 ~ 23,White,Married-civ-spouse,Some-college,United-States,Private,Other-service & Transport-moving,<=50K
+137,Female,28 ~ 40,White,Never-married & Separated & Widowed,HS-grad,United-States,Private,Other-service,<=50K
+138,Male,60 ~ 64,White,Married-civ-spouse,11th,United-States,Private,Craft-repair,<=50K
+139,Female,47 ~ 67,White,Divorced,Some-college,Mexico & United-States,Local-gov,Adm-clerical & Other-service,<=50K
+140,Female,33 ~ 34,White,Married-spouse-absent & Never-married,HS-grad,Guatemala & United-States,Private,Adm-clerical & Priv-house-serv,<=50K
+141,Female,28 ~ 33,Asian-Pac-Islander,Never-married,Bachelors,England & Philippines,Private,Exec-managerial,<=50K
+142,Male,21 ~ 24,White,Never-married,HS-grad,United-States,Private,Craft-repair,<=50K
+143,Male,48,White,Married-civ-spouse,HS-grad,United-States,Private,Craft-repair,<=50K
+144,Male,23,White,Never-married,Bachelors,Dominican-Republic & United-States,Private,Handlers-cleaners,<=50K
+145,Male,54 ~ 71,Black,Married-civ-spouse & Separated,Some-college,United-States,Self-emp-not-inc,Sales,<=50K
+146,Male,29 ~ 49,White,Divorced,HS-grad,United-States,Private,Craft-repair & Machine-op-inspct,<=50K
+147,Female & Male,31 ~ 42,Black,Separated,Bachelors,United-States,Private,Other-service,<=50K
+148,Female,19 ~ 25,White,Never-married,HS-grad,United-States,Private,Other-service,<=50K
+149,Female,44 ~ 49,Asian-Pac-Islander & White,Divorced,Masters,United-States,Self-emp-inc,Exec-managerial,<=50K
+150,Female,28 ~ 33,Asian-Pac-Islander,Never-married,HS-grad,England & Philippines,Private,Exec-managerial,<=50K
+151,Male,45 ~ 46,White,Married-civ-spouse,Masters,United-States,Self-emp-not-inc,Sales,>50K
+152,Female,36 ~ 37,White,Divorced,Some-college,Mexico & United-States,Private,Other-service,<=50K
+153,Male,39 ~ 48,White,Divorced & Never-married,Assoc-acdm,United-States,Federal-gov,Exec-managerial,<=50K
+154,Male,45 ~ 46,White,Widowed,Masters,United-States,Local-gov & State-gov,Protective-serv,<=50K
+155,Male,18 ~ 19,White,Never-married,11th,United-States,Private,Handlers-cleaners,<=50K
+156,Female,62 ~ 66,White,Widowed,Assoc-voc,United-States,Local-gov,Prof-specialty,<=50K
+157,Male,27,White,Never-married,HS-grad,United-States,Private,Other-service,<=50K
+158,Male,24 ~ 28,White,Married-civ-spouse,HS-grad,United-States,State-gov,Protective-serv,<=50K
+159,Male,49 ~ 51,White,Married-civ-spouse,Some-college,United-States,Private,Sales,>50K
+160,Male,24 ~ 27,White,Never-married,Bachelors,United-States,Private,Craft-repair,<=50K
+161,Male,28 ~ 58,White,Married-civ-spouse,Bachelors,United-States,State-gov,Prof-specialty,>50K
+162,Female,27,White,Married-spouse-absent & Never-married,HS-grad,United-States,Private,Sales,<=50K
+163,Male,21 ~ 40,Black,Never-married,HS-grad,United-States,Private,Craft-repair,<=50K
+164,Male,20 ~ 34,Black,Never-married,HS-grad,United-States,Private,Handlers-cleaners,<=50K
+165,Male,18 ~ 19,White,Never-married,HS-grad,United-States,Private,Adm-clerical & Other-service,<=50K
+166,Male,33,White,Married-civ-spouse,Bachelors,United-States,Private,Prof-specialty,<=50K
+167,Male,43 ~ 44,Black,Married-civ-spouse,Some-college,United-States,Local-gov,Exec-managerial & Prof-specialty,>50K
+168,Female,38 ~ 51,White,Divorced & Never-married,Some-college,United-States,Private,Adm-clerical,<=50K
+169,Male,29 ~ 30,Black,Never-married,Some-college,Haiti & United-States,Private,Craft-repair,<=50K
+170,Male,37 ~ 40,White,Married-civ-spouse,7th-8th,Mexico,Private,Machine-op-inspct,>50K
+171,Male,37 ~ 38,White,Married-civ-spouse,Some-college,United-States,Federal-gov & Private,Adm-clerical,>50K
+172,Male,34 ~ 42,Black,Married-civ-spouse,HS-grad,United-States,Private & State-gov,Adm-clerical,<=50K
+173,Female,19 ~ 41,White,Divorced,Bachelors,United-States,Local-gov & Self-emp-not-inc,Exec-managerial,<=50K
+174,Female,31,White,Married-civ-spouse,Masters,United-States,Private,Prof-specialty,<=50K
+175,Male,28 ~ 58,White,Married-civ-spouse,Doctorate,United-States,State-gov,Prof-specialty,>50K
+176,Female,36 ~ 38,Black,Divorced,Some-college,United-States,Private & Self-emp-not-inc,Machine-op-inspct & Prof-specialty,<=50K
+177,Male,24 ~ 26,White,Married-civ-spouse,Some-college,United-States,Private,Machine-op-inspct,<=50K
+178,Male,41 ~ 44,Black,Married-civ-spouse,Bachelors,United-States,Local-gov,Craft-repair & Transport-moving,<=50K
+179,Male,40 ~ 47,White,Married-civ-spouse,Some-college,United-States,Private,Tech-support,<=50K
+180,Male,37 ~ 41,White,Married-civ-spouse,Bachelors,United-States,Federal-gov & Local-gov,Tech-support,<=50K
+181,Male,23 ~ 34,Amer-Indian-Eskimo & White,Married-civ-spouse,5th-6th,Mexico,Private,Transport-moving,<=50K
+182,Male,28 ~ 36,White,Divorced,Some-college,United-States,Private,Craft-repair,<=50K
+183,Female,40 ~ 59,White,Never-married & Widowed,Masters,Germany & United-States,Federal-gov,Exec-managerial & Sales,>50K
+184,Male,35 ~ 40,White,Married-civ-spouse,Masters,United-States,Private,Machine-op-inspct & Prof-specialty,>50K
+185,Male,24,White,Never-married,HS-grad,United-States,Private & Self-emp-not-inc,Sales,<=50K
+186,Female,26 ~ 30,White,Never-married,Masters,Poland & United-States,Private,Prof-specialty,<=50K
+187,Male,51,White,Married-civ-spouse,Bachelors,United-States,Private,Exec-managerial,>50K
+188,Female,42 ~ 58,White,Never-married,Some-college,United-States,Local-gov,Prof-specialty,<=50K
+189,Female,18 ~ 37,White,Divorced & Never-married,HS-grad,United-States,State-gov,Adm-clerical,<=50K
+190,Female,18,White,Never-married,11th,United-States,Private,Sales,<=50K
+191,Male,36 ~ 54,Black,Married-civ-spouse,Bachelors,United-States,Private,Other-service & Transport-moving,>50K
+192,Male,35 ~ 38,White,Divorced,HS-grad,United-States,Private,Craft-repair,<=50K
+193,Female,37 ~ 58,White,Married-civ-spouse,HS-grad,United-States,Private & Self-emp-inc,Exec-managerial & Sales,>50K
+194,Female,17 ~ 20,White,Never-married,11th,United-States,Private,Sales,<=50K
+195,Male,41 ~ 44,Black,Married-civ-spouse,HS-grad,United-States,Local-gov,Craft-repair & Transport-moving,<=50K
+196,Male,37,White,Married-civ-spouse,HS-grad,Portugal & United-States,Private,Craft-repair,>50K
+197,Female,34 ~ 35,Amer-Indian-Eskimo & White,Never-married,Some-college,United-States,Private,Sales,<=50K
+198,Male,53 ~ 60,Asian-Pac-Islander,Married-civ-spouse,HS-grad,Japan & United-States,Private,Craft-repair & Prof-specialty,<=50K
+199,Male,54,White,Married-civ-spouse,7th-8th,United-States,Self-emp-inc,Machine-op-inspct & Prof-specialty,>50K
+200,Male,37 ~ 45,Black,Never-married,Bachelors,United-States,Private,Exec-managerial & Sales,>50K
+201,Female,50 ~ 53,White,Divorced,Assoc-acdm,United-States,Private,Sales,<=50K
+202,Male,26 ~ 38,White,Married-civ-spouse,Bachelors,Germany & Poland,Private,Sales,<=50K
+203,Male,44 ~ 45,White,Married-civ-spouse,Bachelors,United-States,Private,Prof-specialty,<=50K
+204,Male,24 ~ 25,White,Never-married,10th,United-States,Private,Craft-repair,<=50K
+205,Male,31 ~ 42,White,Married-civ-spouse,Some-college,United-States,Private,Handlers-cleaners,<=50K
+206,Male,33 ~ 90,Black,Never-married,HS-grad,United-States,Private,Other-service,<=50K
+207,Female & Male,39 ~ 54,Black,Married-civ-spouse,HS-grad,United-States,Private,Adm-clerical & Other-service,<=50K
+208,Female,33 ~ 53,White,Never-married,Preschool,United-States,Local-gov,Machine-op-inspct & Prof-specialty,<=50K
+209,Female,18,White,Never-married,HS-grad,United-States,Private,Sales,<=50K
+210,Male,42 ~ 66,White,Married-civ-spouse,HS-grad,United-States,Self-emp-not-inc,Farming-fishing,<=50K
+211,Female,72 ~ 75,White,Widowed,Assoc-voc,Columbia & United-States,Private,Adm-clerical,<=50K
+212,Female,65 ~ 74,White,Divorced,HS-grad,United-States,Private,Adm-clerical,<=50K
+213,Male,35,Black,Separated,11th,United-States,Private,Other-service & Transport-moving,<=50K
+214,Female,41 ~ 42,Black,Divorced,HS-grad,United-States,Private,Adm-clerical & Sales,<=50K
+215,Male,25,White,Never-married,Some-college,United-States,Private,Adm-clerical & Transport-moving,<=50K
+216,Female,33 ~ 44,Other,Divorced,Some-college,Puerto-Rico & United-States,Private,Craft-repair & Machine-op-inspct,<=50K
+217,Male,28 ~ 31,White,Never-married,Prof-school,United-States,Private,Prof-specialty,>50K
+218,Male,55 ~ 59,White,Married-civ-spouse,HS-grad,United-States,Local-gov & State-gov,Adm-clerical & Other-service,<=50K
+219,Female,40,White,Never-married,Some-college,United-States,Private & State-gov,Adm-clerical,<=50K
+220,Male,41,White,Married-civ-spouse,Bachelors,Iran & United-States,Private,Exec-managerial,>50K
+221,Male,38 ~ 50,White,Married-civ-spouse,Masters,United-States,Local-gov,Exec-managerial,>50K
+222,Male,22 ~ 23,White,Never-married,HS-grad,United-States,Private,Adm-clerical & Transport-moving,<=50K
+223,Male,40,White,Married-civ-spouse,Bachelors,United-States,Private,Prof-specialty,>50K
+224,Female,41,White,Married-civ-spouse,HS-grad,United-States,Private & Self-emp-not-inc,Exec-managerial & Other-service,<=50K
+225,Male,24 ~ 28,White,Married-civ-spouse,Assoc-acdm,United-States,State-gov,Protective-serv,<=50K
+226,Male,38,White,Divorced,Some-college,United-States,Private,Craft-repair,<=50K
+227,Male,58,White,Married-civ-spouse,HS-grad,United-States,Private,Adm-clerical,>50K
+228,Female,30 ~ 60,White,Divorced & Never-married & Separated,HS-grad,United-States,Private,Other-service,<=50K
+229,Male,40 ~ 47,White,Married-civ-spouse,Assoc-acdm,United-States,Private,Tech-support,>50K
+230,Female,41 ~ 45,White,Married-civ-spouse,Prof-school,United-States,Private,Machine-op-inspct & Prof-specialty,>50K
+231,Female,42 ~ 49,Black,Married-civ-spouse,Bachelors,United-States,Private,Adm-clerical & Machine-op-inspct,<=50K
+232,Female,50 ~ 59,Black,Divorced & Widowed,10th,United-States,Local-gov & Private,Other-service,<=50K
+233,Male,19 ~ 24,White,Never-married,Some-college,United-States,Federal-gov & Local-gov,Adm-clerical & Armed-Forces,<=50K
+234,Male,44 ~ 58,White,Never-married,Some-college,United-States,Private,Transport-moving,<=50K
+235,Male,34 ~ 42,Asian-Pac-Islander,Married-civ-spouse,HS-grad,Cambodia & Taiwan,Private & Self-emp-not-inc,Exec-managerial & Farming-fishing,>50K
+236,Female,20 ~ 21,Asian-Pac-Islander & White,Never-married,HS-grad,United-States,Private,Other-service,<=50K
+237,Female,30 ~ 60,White,Divorced & Never-married & Separated,HS-grad,United-States,Private,Other-service,<=50K
+238,Female,45 ~ 49,White,Divorced & Widowed,Assoc-voc,United-States,Private,Exec-managerial,<=50K
+239,Male,31 ~ 50,White,Divorced,7th-8th,United-States,Private,Craft-repair,<=50K
+240,Female,31 ~ 36,White,Divorced,Bachelors,United-States,Private,Prof-specialty,<=50K
+241,Male,45 ~ 46,White,Married-civ-spouse,HS-grad,United-States,Private,Sales,<=50K
+242,Male,17 ~ 20,White,Never-married,11th,United-States,Private,Other-service,<=50K
+243,Male,57 ~ 59,White,Married-civ-spouse,Some-college,United-States,Private,Sales,<=50K
+244,Male,26 ~ 27,White,Married-civ-spouse,11th,United-States,Private,Craft-repair,<=50K
+245,Male,37 ~ 43,Asian-Pac-Islander,Married-civ-spouse,Some-college,Thailand,Self-emp-inc,Exec-managerial & Other-service,>50K
+246,Male,64 ~ 76,White,Married-civ-spouse,HS-grad,United-States,Private,Exec-managerial,>50K
+247,Female,33,White,Never-married,Bachelors,United-States,Private,Prof-specialty,<=50K
+248,Female,24 ~ 33,White,Married-civ-spouse,HS-grad,United-States,Private,Craft-repair & Machine-op-inspct,>50K
+249,Male,57 ~ 61,White,Married-civ-spouse,HS-grad,United-States,Private,Exec-managerial,>50K
+250,Male,17 ~ 20,White,Never-married,9th,United-States,Private,Other-service,<=50K
+251,Male,48 ~ 50,White,Married-civ-spouse,Masters,United-States,Self-emp-not-inc,Farming-fishing,<=50K
+252,Male,26 ~ 27,White,Never-married,Masters,United-States,Local-gov,Prof-specialty,<=50K
+253,Female,30 ~ 36,White,Divorced & Married-civ-spouse,HS-grad,United-States,Private,Prof-specialty,<=50K
+254,Male,40 ~ 43,Black,Married-civ-spouse,HS-grad,United-States,Private,Handlers-cleaners,<=50K
+255,Male,44 ~ 47,Black & White,Married-civ-spouse,Some-college,United-States,Private,Craft-repair,>50K
+256,Female,35 ~ 40,White,Divorced & Never-married,Some-college,United-States,Private,Exec-managerial,<=50K
+257,Female,25 ~ 28,White,Never-married,Some-college,United-States,Private,Tech-support,<=50K
+258,Female,24 ~ 33,White,Married-civ-spouse,Some-college,United-States,Private,Craft-repair & Machine-op-inspct,>50K
+259,Female,22 ~ 26,White,Never-married,Bachelors,Germany & United-States,Private,Prof-specialty,<=50K
+260,Female & Male,39 ~ 42,White,Married-civ-spouse,Some-college,United-States,Local-gov,Craft-repair,>50K
+261,Female,23 ~ 34,Black,Divorced & Never-married,Assoc-acdm,United-States,Private,Handlers-cleaners & Sales,<=50K
+262,Female,52 ~ 60,White,Divorced,Bachelors,United-States,Private,Prof-specialty,<=50K
+263,Male,21,White,Never-married,HS-grad,United-States,Private,Handlers-cleaners,<=50K
+264,Male,45 ~ 57,White,Married-civ-spouse,Masters,United-States,Federal-gov,Exec-managerial & Sales,>50K
+265,Male,41 ~ 42,White,Married-civ-spouse,Prof-school,United-States,Private,Prof-specialty,>50K
+266,Male,50 ~ 54,White,Divorced,Some-college,United-States,Private,Other-service & Transport-moving,<=50K
+267,Female,22 ~ 25,White,Never-married,Bachelors,United-States,Private,Exec-managerial,<=50K
+268,Male,50,White,Married-civ-spouse,7th-8th,Ecuador & United-States,Private,Craft-repair,<=50K
+269,Male,33 ~ 36,White,Married-civ-spouse,Bachelors,United-States,Private,Machine-op-inspct & Prof-specialty,<=50K
+270,Female,31 ~ 36,White,Divorced,HS-grad,United-States,Private,Prof-specialty,<=50K
+271,Male,29,White,Never-married,Bachelors,United-States,Local-gov,Protective-serv,<=50K
+272,Male,21 ~ 30,White,Never-married,Some-college,United-States,Private,Sales,<=50K
+273,Female,24 ~ 27,Black,Never-married,Bachelors,United-States,Private,Handlers-cleaners & Sales & Tech-support,<=50K
+274,Male,43 ~ 65,White,Married-civ-spouse,HS-grad,United-States,Private,Transport-moving,<=50K
+275,Female,36 ~ 37,White,Divorced,Bachelors,United-States,Self-emp-inc & Self-emp-not-inc,Sales,<=50K
+276,Male,24 ~ 25,White,Never-married,HS-grad,United-States,Private,Craft-repair,<=50K
+277,Male,38 ~ 47,White,Divorced,HS-grad,United-States,Private,Sales,<=50K
+278,Male,48 ~ 52,White,Married-civ-spouse,Bachelors,United-States,Private,Adm-clerical,>50K
+279,Female,20 ~ 21,Asian-Pac-Islander & White,Never-married,Some-college,United-States,Private,Other-service,<=50K
+280,Male,30 ~ 31,White,Married-civ-spouse,HS-grad,United-States,Private,Transport-moving,>50K
+281,Male,54 ~ 55,White,Married-civ-spouse,HS-grad,United-States,Private,Sales,>50K
+282,Female,23 ~ 24,Asian-Pac-Islander & White,Married-civ-spouse,Some-college,Laos & Mexico,Private,Adm-clerical,<=50K
+283,Female,42 ~ 43,White,Divorced & Never-married,HS-grad,United-States,Private,Adm-clerical,<=50K
+284,Male,26 ~ 31,White,Never-married,Assoc-acdm,United-States,Private,Tech-support,<=50K
+285,Female,46 ~ 47,White,Never-married,Assoc-acdm,United-States,Private,Prof-specialty,<=50K
+286,Female & Male,34 ~ 35,White,Married-civ-spouse,Assoc-acdm,United-States,Private,Adm-clerical,>50K
+287,Male,41 ~ 61,White,Married-civ-spouse,Some-college,United-States,Self-emp-inc & Self-emp-not-inc,Farming-fishing,>50K
+288,Male,20 ~ 26,White,Never-married,Bachelors,United-States,Private,Sales,<=50K
+289,Male,34 ~ 42,Asian-Pac-Islander,Married-civ-spouse,Masters,Cambodia & Taiwan,Private & Self-emp-not-inc,Exec-managerial & Farming-fishing,>50K
+290,Female,36 ~ 38,Black,Divorced,Bachelors,United-States,Private & Self-emp-not-inc,Machine-op-inspct & Prof-specialty,>50K
+291,Male,22 ~ 29,White,Never-married,Some-college,United-States,Private,Exec-managerial & Sales,<=50K
+292,Male,24 ~ 26,White,Never-married,Some-college,United-States,Private,Machine-op-inspct,<=50K
+293,Male,71 ~ 77,White,Married-civ-spouse,Some-college,United-States,Self-emp-not-inc,Sales,<=50K
+294,Female,22,White,Married-civ-spouse,5th-6th,Mexico & United-States,Private,Machine-op-inspct,<=50K
+295,Female,29,White,Divorced & Never-married,Some-college,United-States,Private,Tech-support,<=50K
+296,Female,62 ~ 63,White,Widowed,HS-grad,El-Salvador & United-States,Private & Self-emp-not-inc,Other-service,<=50K
+297,Male,39 ~ 41,White,Married-civ-spouse,HS-grad,United-States,Self-emp-not-inc,Exec-managerial,<=50K
+298,Male,43 ~ 51,White,Married-civ-spouse,Some-college,United-States,Private,Craft-repair,<=50K
+299,Male,33 ~ 35,White,Divorced,HS-grad,United-States,Local-gov & Private,Transport-moving,<=50K
+300,Female,29 ~ 32,White,Never-married,11th,United-States,Private,Exec-managerial & Handlers-cleaners,<=50K
+301,Male,58 ~ 76,White,Married-civ-spouse,Masters,United-States,Self-emp-not-inc,Craft-repair,<=50K
+302,Male,42 ~ 63,White,Married-civ-spouse,HS-grad,United-States,Self-emp-not-inc,Farming-fishing,<=50K
+303,Female,42 ~ 43,White,Married-civ-spouse,Some-college,United-States,Private,Adm-clerical & Prof-specialty,>50K
+304,Male,44 ~ 58,Black & White,Married-civ-spouse,HS-grad,United-States,Self-emp-not-inc,Handlers-cleaners,<=50K
+305,Male,60 ~ 66,White,Never-married,HS-grad,United-States,Private,Transport-moving,<=50K
+306,Male,41 ~ 44,Black,Never-married,Some-college,United-States,Private,Craft-repair,<=50K
+307,Male,26 ~ 27,White,Never-married,Bachelors,United-States,Private,Adm-clerical & Transport-moving,<=50K
+308,Male,32 ~ 47,White,Never-married,Assoc-voc,United-States,Private,Other-service,<=50K
+309,Male,55 ~ 59,White,Married-civ-spouse,10th,United-States,Local-gov & State-gov,Adm-clerical & Other-service,<=50K
+310,Male,44 ~ 57,White,Married-civ-spouse,HS-grad,United-States,Private,Exec-managerial & Handlers-cleaners & Transport-moving,<=50K
+311,Male,17 ~ 19,White,Never-married,5th-6th,Mexico,Private,Other-service,<=50K
+312,Male,30,White,Never-married,HS-grad,United-States,Private,Craft-repair,<=50K
+313,Male,49 ~ 60,White,Never-married,Masters,United-States,Private,Prof-specialty,<=50K
+314,Male,19 ~ 30,Black,Never-married,HS-grad,Germany & Haiti,Private,Exec-managerial & Sales,<=50K
+315,Male,45 ~ 49,Black,Married-civ-spouse,HS-grad,United-States,Private,Other-service & Transport-moving,<=50K
+316,Male,26,White,Never-married,Assoc-acdm,United-States,Private & Self-emp-not-inc,Sales,<=50K
+317,Male,38,White,Married-civ-spouse,Assoc-voc,United-States,Private & Self-emp-not-inc,Craft-repair,>50K
+318,Male,27 ~ 36,White,Married-civ-spouse,HS-grad,United-States,State-gov,Protective-serv & Transport-moving,>50K
+319,Male,27 ~ 33,White,Never-married,HS-grad,Mexico & United-States,Private,Farming-fishing,<=50K
+320,Female,22 ~ 31,Black,Never-married,Some-college,United-States,Private & State-gov,Protective-serv & Transport-moving,<=50K
+321,Male,35 ~ 43,White,Never-married,Bachelors,United-States,Private & Self-emp-not-inc,Sales,<=50K
+322,Male,51 ~ 56,White,Divorced & Married-spouse-absent,Assoc-acdm,Iran & United-States,Private,Other-service,<=50K
+323,Male,19 ~ 31,White,Never-married,Bachelors,United-States,Private,Prof-specialty,<=50K
+324,Male,33 ~ 36,White,Married-civ-spouse,Bachelors,United-States,Private,Exec-managerial,>50K
+325,Male,26 ~ 34,White,Married-civ-spouse,HS-grad,United-States,Private,Other-service,<=50K
+326,Male,33 ~ 46,White,Married-civ-spouse,Bachelors,United-States,Private,Exec-managerial,>50K
+327,Male,38 ~ 46,White,Married-civ-spouse,11th,United-States,Local-gov,Transport-moving,<=50K
+328,Male,30 ~ 38,White,Married-civ-spouse,HS-grad,United-States,Federal-gov,Adm-clerical,>50K
+329,Male,63 ~ 65,Other & White,Widowed,11th,United-States,Private,Farming-fishing & Other-service,<=50K
+330,Male,40 ~ 44,White,Married-civ-spouse,Assoc-voc,United-States,Private,Tech-support,>50K
+331,Female,42 ~ 43,White,Married-civ-spouse,HS-grad,United-States,Private,Adm-clerical & Prof-specialty,<=50K
+332,Male,26 ~ 33,White,Married-civ-spouse,9th,Portugal,Private & Self-emp-not-inc,Craft-repair,<=50K
+333,Female,35 ~ 36,White,Married-civ-spouse,10th,United-States,Private,Other-service,<=50K
+334,Male,62 ~ 64,White,Married-civ-spouse,Masters,United-States,Private,Prof-specialty,>50K
+335,Male,43 ~ 65,White,Married-civ-spouse,Bachelors,United-States,Private,Transport-moving,<=50K
+336,Male,43,White,Divorced,Bachelors,United-States,Private,Exec-managerial,>50K
+337,Male,22 ~ 23,White,Married-spouse-absent & Never-married,HS-grad,United-States,Private,Sales,<=50K
+338,Male,27 ~ 28,White,Married-civ-spouse,HS-grad,United-States,Private,Craft-repair,<=50K
+339,Male,54 ~ 56,White,Married-civ-spouse,Some-college,United-States,Self-emp-not-inc,Sales,<=50K
+340,Female,20 ~ 22,White,Never-married,Assoc-acdm,United-States,Private,Sales,<=50K
+341,Female,57 ~ 59,White,Divorced,Bachelors,United-States,Private,Exec-managerial,>50K
+342,Female,39 ~ 46,White,Divorced,HS-grad,United-States,Private,Sales,<=50K
+343,Female,26 ~ 34,White,Never-married,Some-college,United-States,Federal-gov & Local-gov,Adm-clerical,<=50K
+344,Male,17 ~ 21,White,Never-married,11th,United-States,Private,Other-service,<=50K
+345,Male,31 ~ 40,White,Married-civ-spouse,Assoc-voc,United-States,State-gov,Machine-op-inspct,>50K
+346,Male,40 ~ 45,Black & White,Married-civ-spouse,HS-grad,United-States,Private,Machine-op-inspct,<=50K
+347,Male,41 ~ 44,Black,Never-married,HS-grad,United-States,Private,Craft-repair,<=50K
+348,Female,20 ~ 22,White,Never-married,Some-college,United-States,Local-gov,Adm-clerical & Prof-specialty,<=50K
+349,Female,33,White,Married-civ-spouse,HS-grad,United-States,Private,Craft-repair,<=50K
+350,Male,22 ~ 23,White,Married-spouse-absent & Never-married,Some-college,United-States,Private,Sales,<=50K
+351,Male,40 ~ 46,White,Divorced,Masters,Iran & United-States,Self-emp-not-inc,Exec-managerial,<=50K
+352,Male,38,White,Married-civ-spouse,HS-grad,United-States,Private,Sales,<=50K
+353,Male,50 ~ 54,White,Divorced,HS-grad,United-States,Private,Other-service & Transport-moving,<=50K
+354,Female,44 ~ 46,White,Divorced,5th-6th,United-States,Private,Craft-repair,<=50K
+355,Male,22 ~ 25,White,Married-civ-spouse,Some-college,United-States,Private,Craft-repair,<=50K
+356,Female,39 ~ 46,White,Divorced,Some-college,United-States,Private,Sales,<=50K
+357,Female,33 ~ 36,White,Married-civ-spouse,Some-college,United-States,Local-gov,Adm-clerical & Transport-moving,<=50K
+358,Female,18 ~ 23,White,Never-married,HS-grad,United-States,Private,Other-service,<=50K
+359,Male,29,White,Separated,HS-grad,United-States,Private & Self-emp-not-inc,Machine-op-inspct & Prof-specialty,<=50K
+360,Female,44,White,Married-civ-spouse,Some-college,United-States,Private,Adm-clerical & Sales,>50K
+361,Female,18 ~ 19,White,Never-married,Some-college,United-States,Private,Adm-clerical,<=50K
+362,Female,19 ~ 20,White,Never-married,HS-grad,United-States,Private,Other-service,<=50K
+363,Female,35 ~ 36,White,Married-civ-spouse,HS-grad,United-States,Private,Other-service,>50K
+364,Male,26 ~ 27,White,Never-married,Bachelors,United-States,Private,Craft-repair,<=50K
+365,Male,29 ~ 46,White,Separated,Assoc-acdm,United-States,Self-emp-not-inc,Craft-repair,<=50K
+366,Female,30 ~ 60,White,Divorced & Never-married & Separated,HS-grad,United-States,Private,Other-service,<=50K
+367,Male,40 ~ 44,White,Married-civ-spouse,Some-college,United-States,Private,Tech-support,<=50K
+368,Female,44 ~ 45,White,Divorced,Some-college,United-States,Private,Exec-managerial & Handlers-cleaners,<=50K
+369,Male,25 ~ 32,White,Married-civ-spouse,Bachelors,United-States,Private,Exec-managerial,>50K
+370,Male,52 ~ 61,White,Married-civ-spouse,Bachelors,United-States,Self-emp-inc,Exec-managerial,>50K
+371,Male,20,White,Never-married,Some-college,United-States,Private,Handlers-cleaners,<=50K
+372,Female,28 ~ 40,White,Never-married & Separated & Widowed,Some-college,United-States,Private,Other-service,<=50K
+373,Male,43 ~ 50,White,Married-civ-spouse,Bachelors,United-States,State-gov,Protective-serv,>50K
+374,Female,34 ~ 36,White,Divorced,Assoc-voc,United-States,Private,Tech-support,<=50K
+375,Male,24 ~ 28,Other & White,Married-civ-spouse,7th-8th,Puerto-Rico & United-States,Private,Handlers-cleaners,<=50K
+376,Male,41,White,Married-civ-spouse,Masters,Iran & United-States,Private,Exec-managerial,>50K
+377,Male,28 ~ 30,White,Married-civ-spouse,HS-grad,United-States,Private,Adm-clerical,<=50K
+378,Male,46 ~ 50,White,Married-civ-spouse,HS-grad,United-States,Self-emp-not-inc,Craft-repair,<=50K
+379,Male,25 ~ 32,White,Married-civ-spouse,Some-college,United-States,Private,Exec-managerial,<=50K
+380,Female,41 ~ 42,Black,Divorced & Separated,Some-college,United-States,Federal-gov & Local-gov,Other-service,<=50K
+381,Female,24 ~ 31,Black,Never-married & Separated,HS-grad,United-States,Private,Handlers-cleaners & Sales,<=50K
+382,Female,32 ~ 33,White,Divorced,Some-college,Canada & United-States,Private,Exec-managerial,<=50K
+383,Male,33 ~ 46,White,Married-civ-spouse,Doctorate,United-States,Private,Exec-managerial,>50K
+384,Male,31 ~ 40,White,Married-civ-spouse,Some-college,United-States,State-gov,Machine-op-inspct,<=50K
+385,Male,35 ~ 39,White,Divorced,12th,United-States,Private,Craft-repair,>50K
+386,Male,46 ~ 52,White,Married-civ-spouse,1st-4th,Mexico,Private,Machine-op-inspct,<=50K
+387,Female,30 ~ 31,White,Never-married,11th,Mexico & United-States,Private,Other-service,<=50K
+388,Male,34 ~ 66,Black,Separated,11th,United-States,Local-gov & Private,Machine-op-inspct,<=50K
+389,Female,34 ~ 47,White,Divorced,HS-grad,United-States,State-gov,Other-service & Transport-moving,<=50K
+390,Male,20 ~ 26,White,Married-civ-spouse,Some-college,United-States,Private,Sales,<=50K
+391,Male,17,White,Never-married,11th,United-States,Private,Handlers-cleaners,<=50K
+392,Female,30 ~ 32,White,Married-civ-spouse,Bachelors,United-States,Private & State-gov,Exec-managerial,>50K
+393,Male,29 ~ 37,White,Divorced & Separated,HS-grad,Guatemala & United-States,Private,Farming-fishing,<=50K
+394,Female,33 ~ 46,White,Never-married,10th,United-States,Private,Craft-repair,<=50K
+395,Male,25,White,Married-civ-spouse,HS-grad,United-States,Private,Farming-fishing & Transport-moving,<=50K
+396,Male,25 ~ 36,White,Never-married,Masters,United-States,Federal-gov & Local-gov,Prof-specialty,<=50K
+397,Male,23,White,Never-married,HS-grad,Dominican-Republic & United-States,Private,Handlers-cleaners,<=50K
+398,Male,53 ~ 63,White,Married-civ-spouse,HS-grad,United-States,Self-emp-inc,Exec-managerial,>50K
+399,Male,43 ~ 47,White,Married-civ-spouse,Masters,United-States,Federal-gov & Local-gov,Prof-specialty,<=50K
+400,Female,40 ~ 41,White,Divorced & Married-spouse-absent,Bachelors,United-States,Self-emp-not-inc,Prof-specialty,<=50K
+401,Female,30 ~ 58,White,Married-civ-spouse,Assoc-acdm,United-States,Private,Other-service,>50K
+402,Male,22 ~ 27,Asian-Pac-Islander,Never-married,Some-college,Philippines & Taiwan,Private,Craft-repair & Sales,<=50K
+403,Male,33,White,Married-civ-spouse,Masters,United-States,Private,Prof-specialty,>50K
+404,Male,17 ~ 34,Black,Never-married,HS-grad,United-States,Local-gov,Farming-fishing & Other-service,<=50K
+405,Female,34,White,Divorced & Never-married,Some-college,United-States,Local-gov,Adm-clerical & Protective-serv,<=50K
+406,Male,23 ~ 41,White,Married-civ-spouse,Some-college,United-States,Private,Adm-clerical & Transport-moving,<=50K
+407,Female,42 ~ 59,White,Married-civ-spouse,Some-college,United-States,Local-gov,Adm-clerical,<=50K
+408,Male,20 ~ 29,White,Never-married,Bachelors,United-States,Private,Prof-specialty,<=50K
+409,Female,38 ~ 51,White,Divorced & Never-married,HS-grad,United-States,Private,Adm-clerical,<=50K
+410,Male,19 ~ 24,White,Never-married,HS-grad,United-States,Federal-gov & Local-gov,Adm-clerical & Armed-Forces,<=50K
+411,Male,44 ~ 45,White,Married-civ-spouse,Some-college,United-States,Private,Prof-specialty,>50K
+412,Male,24 ~ 27,White,Never-married,9th,Mexico & United-States,Private,Craft-repair,<=50K
+413,Male,17 ~ 20,White,Never-married,Some-college,United-States,Private,Sales,<=50K
+414,Female,44 ~ 54,Black,Divorced & Widowed,HS-grad,United-States,Local-gov & Private,Exec-managerial,<=50K
+415,Male,48 ~ 51,Amer-Indian-Eskimo,Married-civ-spouse,HS-grad,United-States,Private & Self-emp-not-inc,Craft-repair,<=50K
+416,Male,20 ~ 25,White,Married-civ-spouse,HS-grad,United-States,Private,Machine-op-inspct & Prof-specialty,<=50K
+417,Female,19 ~ 40,Black & Other,Never-married,HS-grad,United-States,Private,Machine-op-inspct & Sales,<=50K
+418,Male,45 ~ 61,White,Married-civ-spouse,Some-college,United-States,Self-emp-inc,Craft-repair,>50K
+419,Male,60 ~ 64,White,Married-civ-spouse,HS-grad,United-States,Private,Craft-repair,>50K
+420,Female,28 ~ 44,White,Married-civ-spouse,HS-grad,United-States,Private & Self-emp-not-inc,Sales,>50K
+421,Male,40 ~ 57,Asian-Pac-Islander & Black,Married-civ-spouse,Assoc-voc,United-States,Private,Machine-op-inspct,>50K
+422,Female,30 ~ 32,White,Married-civ-spouse,HS-grad,United-States,Private & State-gov,Exec-managerial,<=50K
+423,Male,30 ~ 38,Black,Married-civ-spouse,Some-college,United-States,Private,Transport-moving,<=50K
+424,Male,22 ~ 23,White,Married-civ-spouse,HS-grad,United-States,Private,Other-service & Transport-moving,<=50K
+425,Male,33 ~ 44,White,Divorced & Never-married,Assoc-acdm,United-States,Private,Farming-fishing & Other-service,<=50K
+426,Male,49 ~ 54,Black,Married-civ-spouse,HS-grad,United-States,Local-gov,Craft-repair & Transport-moving,<=50K
+427,Male,32 ~ 35,White,Married-civ-spouse,Bachelors,United-States,Private,Prof-specialty,<=50K
+428,Male,43 ~ 50,White,Married-spouse-absent,1st-4th,United-States,Private & Self-emp-not-inc,Craft-repair,<=50K
+429,Female,20 ~ 24,White,Never-married,Bachelors,United-States,Private,Tech-support,<=50K
+430,Female,37 ~ 43,Asian-Pac-Islander & White,Married-civ-spouse,HS-grad,South & United-States,Private,Adm-clerical & Prof-specialty,<=50K
+431,Male,25 ~ 52,White,Divorced & Never-married,HS-grad,United-States,Private,Transport-moving,<=50K
+432,Male,38 ~ 39,White,Married-civ-spouse,Some-college,United-States,Private,Transport-moving,<=50K
+433,Male,48 ~ 49,White,Married-civ-spouse,Masters,United-States,Private,Exec-managerial,>50K
+434,Female,30 ~ 33,White,Married-civ-spouse,Bachelors,United-States,Private,Tech-support,>50K
+435,Male,49 ~ 60,White,Never-married,Some-college,United-States,Private,Prof-specialty,>50K
+436,Male,35 ~ 41,White,Never-married,HS-grad,Japan & United-States,Private,Craft-repair,<=50K
+437,Male,24 ~ 30,White,Never-married,HS-grad,United-States,Private,Transport-moving,<=50K
+438,Female,50 ~ 67,White,Divorced,Assoc-voc,United-States,Private,Adm-clerical & Other-service,<=50K
+439,Female,33 ~ 46,White,Never-married,Bachelors,United-States,Private,Craft-repair,<=50K
+440,Male,17 ~ 25,White,Never-married,9th,United-States,Private,Other-service,<=50K
+441,Male,22 ~ 27,Amer-Indian-Eskimo & White,Never-married,Some-college,United-States,Private,Handlers-cleaners,<=50K
+442,Male,27,White,Never-married,10th,United-States,Private,Other-service,<=50K
+443,Female,18 ~ 23,White,Never-married,HS-grad,United-States,Private,Other-service,<=50K
+444,Male,26 ~ 33,White,Married-civ-spouse,Assoc-acdm,Portugal,Private & Self-emp-not-inc,Craft-repair,<=50K
+445,Male,38 ~ 43,White,Married-civ-spouse,Some-college,United-States,Self-emp-not-inc,Craft-repair,<=50K
+446,Male,28 ~ 48,White,Divorced & Never-married,Bachelors,United-States,State-gov,Prof-specialty,<=50K
+447,Female,41 ~ 42,White,Divorced & Married-spouse-absent,HS-grad,United-States,Private,Craft-repair & Prof-specialty,<=50K
+448,Female,25 ~ 33,Black,Divorced & Married-spouse-absent,Some-college,United-States,Private,Adm-clerical,<=50K
+449,Male,51 ~ 59,White,Married-civ-spouse,HS-grad,United-States,Local-gov,Other-service & Transport-moving,<=50K
+450,Female,43 ~ 52,White,Divorced & Never-married,Bachelors,United-States,Federal-gov & Local-gov,Adm-clerical & Prof-specialty,<=50K
+451,Male,38,White,Married-civ-spouse,Bachelors,United-States,Private,Sales,>50K
+452,Female,28 ~ 40,White,Never-married & Separated & Widowed,HS-grad,United-States,Private,Other-service,<=50K
+453,Male,46 ~ 47,White,Divorced,HS-grad,United-States,Federal-gov & Private,Adm-clerical,<=50K
+454,Female,35 ~ 37,White,Divorced & Never-married,Assoc-acdm,United-States,Private,Exec-managerial,<=50K
+455,Female,34 ~ 41,White,Divorced,HS-grad,United-States,Private,Prof-specialty,<=50K
+456,Male,33,White,Never-married,Bachelors,United-States,Private,Craft-repair,<=50K
+457,Female,40 ~ 41,White,Divorced & Never-married,HS-grad,United-States,Private,Adm-clerical,<=50K
+458,Male,19 ~ 20,White,Never-married,Some-college,United-States,Private,Machine-op-inspct,<=50K
+459,Male,23 ~ 24,White,Never-married,5th-6th,El-Salvador & United-States,Private,Other-service,<=50K
+460,Female,22 ~ 26,White,Never-married,Some-college,Germany & United-States,Private,Prof-specialty,<=50K
+461,Male,23,White,Never-married,HS-grad,Poland & United-States,Local-gov,Farming-fishing & Protective-serv,<=50K
+462,Male,62 ~ 63,White,Married-civ-spouse,HS-grad,United-States,Local-gov,Other-service & Transport-moving,<=50K
+463,Male,47 ~ 52,White,Married-civ-spouse,Some-college,United-States,Private,Adm-clerical,<=50K
+464,Female,50 ~ 58,White,Divorced,Some-college,England & France,Private,Adm-clerical & Other-service,<=50K
+465,Female,25 ~ 42,White,Never-married & Separated,Bachelors,United-States,Private,Sales,<=50K
+466,Male,20 ~ 24,Black,Never-married,Bachelors,United-States,Private,Exec-managerial & Sales,<=50K
+467,Male,19 ~ 24,White,Never-married,Some-college,United-States,Private,Protective-serv,<=50K
+468,Male,43,White,Married-civ-spouse,Some-college,England & United-States,Private,Exec-managerial,<=50K
+469,Female,47 ~ 49,Black,Separated,HS-grad,United-States,Local-gov,Adm-clerical & Other-service,<=50K
+470,Female,39 ~ 50,White,Divorced,HS-grad,United-States,Private,Other-service,<=50K
+471,Male,47 ~ 49,White,Married-spouse-absent,Assoc-voc,El-Salvador & United-States,Private,Handlers-cleaners,<=50K
+472,Male,31 ~ 32,White,Never-married,Assoc-voc,United-States,Private,Craft-repair,<=50K
+473,Male,34,White,Married-civ-spouse,Some-college,United-States,Private,Prof-specialty,>50K
+474,Male,28 ~ 36,White,Divorced,HS-grad,United-States,Private,Craft-repair,<=50K
+475,Female,23 ~ 25,Amer-Indian-Eskimo & White,Never-married,Some-college,United-States,Private,Adm-clerical,<=50K
+476,Male,34,White,Married-civ-spouse,Bachelors,United-States,Private,Prof-specialty,>50K
+477,Male,38,White,Married-civ-spouse,Bachelors,United-States,Self-emp-inc,Exec-managerial,>50K
+478,Male,50 ~ 51,White,Married-civ-spouse,HS-grad,United-States,Private,Exec-managerial,>50K
+479,Male,24 ~ 63,Black,Divorced & Widowed,Some-college,United-States,Federal-gov & Local-gov,Handlers-cleaners,<=50K
+480,Male,37 ~ 41,White,Married-civ-spouse,Some-college,United-States,Federal-gov & Local-gov,Tech-support,>50K
+481,Male,44,White,Divorced,Some-college,United-States,Private,Craft-repair & Machine-op-inspct,>50K
+482,Female,28 ~ 44,White,Married-civ-spouse,Some-college,United-States,Private & Self-emp-not-inc,Sales,<=50K
+483,Male,42 ~ 43,White,Married-civ-spouse,Bachelors,United-States,Private & Self-emp-not-inc,Exec-managerial,>50K
+484,Female,65 ~ 74,White,Divorced,Some-college,United-States,Private,Adm-clerical,<=50K
+485,Male,38,White,Married-civ-spouse,HS-grad,United-States,Private & Self-emp-not-inc,Craft-repair,<=50K
+486,Male,44 ~ 48,White,Married-civ-spouse,Masters,United-States,Self-emp-not-inc,Prof-specialty,<=50K
+487,Female,33 ~ 44,Other,Divorced,11th,Puerto-Rico & United-States,Private,Craft-repair & Machine-op-inspct,<=50K
+488,Male,24 ~ 26,White,Never-married,HS-grad,United-States,Private,Machine-op-inspct,<=50K
+489,Male,36 ~ 40,Black,Married-civ-spouse,HS-grad,Jamaica & United-States,Private,Other-service,<=50K
+490,Female,41,White,Married-civ-spouse,Assoc-acdm,United-States,Private & Self-emp-not-inc,Exec-managerial & Other-service,>50K
+491,Male,67 ~ 79,White,Married-civ-spouse,Prof-school,United-States,Private,Prof-specialty,>50K
+492,Male,39 ~ 56,White,Married-civ-spouse,12th,United-States,Local-gov,Tech-support,<=50K
+493,Female,57 ~ 65,Black,Widowed,1st-4th,United-States,Private,Priv-house-serv,<=50K
+494,Male,29 ~ 47,White,Separated,Assoc-voc,United-States,Private,Craft-repair,<=50K
+495,Female,26 ~ 31,White,Never-married,Bachelors,United-States,Private & Self-emp-inc,Farming-fishing,<=50K
+496,Male,44 ~ 55,White,Married-civ-spouse,Some-college,United-States,Private & Self-emp-not-inc,Transport-moving,<=50K
+497,Male,29,White,Never-married,Doctorate,United-States,Private,Prof-specialty,<=50K
+498,Female,30 ~ 32,White,Never-married,Some-college,United-States,Private,Handlers-cleaners,<=50K
+499,Male,26 ~ 27,White,Never-married,HS-grad,United-States,Private,Adm-clerical & Transport-moving,<=50K
+500,Male,27 ~ 29,White,Married-civ-spouse,Some-college,United-States,Private,Sales,<=50K
+501,Female,30 ~ 32,White,Never-married,HS-grad,United-States,Private,Handlers-cleaners,<=50K
+502,Female,30 ~ 58,White,Married-civ-spouse,10th,United-States,Private,Other-service,<=50K
+503,Male,35 ~ 42,White,Married-civ-spouse,Some-college,United-States,Local-gov,Other-service & Protective-serv,<=50K
+504,Male,21,White,Never-married,HS-grad,United-States,Private,Handlers-cleaners,<=50K
+505,Male,28 ~ 29,White,Never-married,Some-college,United-States,Private,Craft-repair,<=50K
+506,Male,46 ~ 47,White,Divorced,Some-college,United-States,Self-emp-inc & Self-emp-not-inc,Exec-managerial,<=50K
+507,Female,36 ~ 45,White,Separated,HS-grad,Mexico & United-States,Private & Self-emp-not-inc,Other-service,<=50K
+508,Female,72 ~ 75,White,Widowed,11th,Columbia & United-States,Private,Adm-clerical,<=50K
+509,Female,28 ~ 35,Black,Married-civ-spouse,HS-grad,Cuba & United-States,Private,Machine-op-inspct & Prof-specialty,<=50K
+510,Female,28 ~ 33,Black,Divorced,Assoc-voc,United-States,Federal-gov & Private,Craft-repair & Machine-op-inspct,>50K
+511,Female,36 ~ 69,White,Never-married,11th,United-States,Private,Machine-op-inspct,<=50K
+512,Male,31 ~ 35,White,Married-civ-spouse,HS-grad,Canada & United-States,Private,Machine-op-inspct & Prof-specialty,<=50K
+513,Female,34 ~ 37,White,Married-civ-spouse,HS-grad,United-States,Private,Tech-support,<=50K
+514,Male,30 ~ 31,White,Married-civ-spouse,11th,Mexico,Private,Other-service,<=50K
+515,Male,28 ~ 41,White,Divorced & Never-married,Bachelors,United-States,Private,Other-service & Transport-moving,<=50K
+516,Male,54 ~ 55,White,Married-civ-spouse,Bachelors,United-States,Private,Sales,>50K
+517,Male,46 ~ 47,White,Married-civ-spouse,Some-college,United-States,Private,Prof-specialty,>50K
+518,Female,24 ~ 27,Black,Never-married,HS-grad,United-States,Private,Handlers-cleaners & Sales & Tech-support,<=50K
+519,Male,52,White,Married-civ-spouse,Bachelors,United-States,Self-emp-not-inc,Prof-specialty,>50K
+520,Male,20 ~ 21,Amer-Indian-Eskimo & White,Never-married,HS-grad,United-States,Private,Handlers-cleaners,<=50K
+521,Male,39 ~ 43,White,Married-civ-spouse,Masters,United-States,Self-emp-inc,Exec-managerial,<=50K
+522,Female,36 ~ 45,White,Separated,7th-8th,Mexico & United-States,Private & Self-emp-not-inc,Other-service,<=50K
+523,Male,29 ~ 46,White,Separated,HS-grad,United-States,Self-emp-not-inc,Craft-repair,<=50K
+524,Male,47 ~ 51,White,Divorced,Masters,Scotland & United-States,Private,Exec-managerial,<=50K
+525,Male,24 ~ 27,White,Never-married,HS-grad,Mexico & United-States,Private,Craft-repair,<=50K
+526,Male,51,White,Married-civ-spouse,HS-grad,United-States,Private,Prof-specialty,<=50K
+527,Male,17 ~ 18,White,Never-married,11th,United-States,Private,Sales,<=50K
+528,Male,37,White,Married-civ-spouse,Assoc-voc,United-States,Private,Craft-repair,>50K
+529,Female,27,White,Never-married,Doctorate,United-States,Private,Prof-specialty & Tech-support,<=50K
+530,Male,29 ~ 32,White,Married-civ-spouse,Bachelors,United-States,Private,Exec-managerial,>50K
+531,Female,36 ~ 37,White,Divorced,Assoc-acdm,United-States,Self-emp-inc & Self-emp-not-inc,Sales,<=50K
+532,Female,42 ~ 58,White,Never-married,Bachelors,United-States,Local-gov,Prof-specialty,<=50K
+533,Male,26 ~ 43,White,Married-civ-spouse,Some-college,United-States,Self-emp-not-inc,Craft-repair,<=50K
+534,Male,57 ~ 59,White,Married-civ-spouse,HS-grad,United-States,Private,Sales,>50K
+535,Male,58 ~ 59,White,Married-civ-spouse,HS-grad,United-States,Private,Craft-repair,<=50K
+536,Male,27 ~ 28,White,Married-civ-spouse,HS-grad,United-States,Private,Machine-op-inspct & Tech-support,<=50K
+537,Male,25 ~ 31,White,Never-married,Bachelors,United-States,Private & Self-emp-not-inc,Tech-support,<=50K
+538,Female,21 ~ 22,White,Never-married,Some-college,United-States,Private,Sales,<=50K
+539,Male,23 ~ 29,White,Never-married,Some-college,United-States,Private,Adm-clerical & Transport-moving,<=50K
+540,Male,18 ~ 19,White,Never-married,11th,United-States,Private,Adm-clerical & Other-service,<=50K
+541,Male,52 ~ 65,White,Married-civ-spouse,10th,United-States,Private,Craft-repair,>50K
+542,Male,50 ~ 57,White,Divorced & Separated,Bachelors,United-States,Self-emp-inc,Prof-specialty,<=50K
+543,Male,60 ~ 66,White,Never-married,7th-8th,United-States,Private,Transport-moving,>50K
+544,Male,31 ~ 35,White,Married-civ-spouse,Bachelors,Canada & United-States,Private,Machine-op-inspct & Prof-specialty,>50K
+545,Female,23,White,Never-married,Bachelors,United-States,Private,Adm-clerical,<=50K
+546,Male,24 ~ 27,White,Never-married,HS-grad,United-States,Private,Sales,<=50K
+547,Male,42,White,Married-civ-spouse,Prof-school,United-States,Private & Self-emp-not-inc,Prof-specialty,>50K
+548,Male,25 ~ 31,White,Never-married,Some-college,United-States,Private & Self-emp-not-inc,Tech-support,<=50K
+549,Female,49 ~ 57,White,Married-spouse-absent & Never-married,Bachelors,United-States,Private,Prof-specialty,<=50K
+550,Male,32 ~ 54,White,Never-married,Bachelors,United-States,Private,Tech-support,<=50K
+551,Male,18 ~ 19,White,Never-married,Some-college,United-States,Private,Adm-clerical & Other-service,<=50K
+552,Female,30 ~ 60,White,Divorced & Never-married & Separated,7th-8th,United-States,Private,Other-service,<=50K
+553,Male,35 ~ 42,White,Married-civ-spouse,9th,United-States,Local-gov,Other-service & Protective-serv,<=50K
+554,Male,35 ~ 41,White,Divorced & Never-married,Assoc-acdm,United-States,Self-emp-not-inc,Farming-fishing & Other-service,<=50K
+555,Female,47 ~ 48,Black,Never-married,HS-grad,United-States,Private & Self-emp-not-inc,Adm-clerical & Other-service,<=50K
+556,Male,51 ~ 52,White,Married-civ-spouse,Masters,United-States,Private,Craft-repair,>50K
+557,Male,27 ~ 29,Amer-Indian-Eskimo & White,Never-married,HS-grad,United-States,Private,Craft-repair,<=50K
+558,Male,23 ~ 36,Black,Separated,HS-grad,United-States,Local-gov,Exec-managerial,<=50K
+559,Female,17 ~ 31,Other & White,Never-married,10th,United-States,Private,Other-service,<=50K
+560,Female,52 ~ 60,White,Divorced,Masters,United-States,Private,Prof-specialty,<=50K
+561,Male,24 ~ 27,White,Never-married,HS-grad,United-States,Private,Craft-repair,<=50K
+562,Male,24 ~ 28,Other & White,Married-civ-spouse,HS-grad,Puerto-Rico & United-States,Private,Handlers-cleaners,<=50K
+563,Male,26 ~ 28,White,Never-married,Bachelors,United-States,Local-gov & State-gov,Prof-specialty,<=50K
+564,Female,25 ~ 27,White,Never-married,Bachelors,United-States,Private,Other-service,<=50K
+565,Male,30 ~ 39,White,Never-married,HS-grad,United-States,Private,Handlers-cleaners,<=50K
+566,Male,30 ~ 38,Black,Married-civ-spouse,HS-grad,United-States,Private,Transport-moving,<=50K
+567,Male,48 ~ 50,White,Married-civ-spouse,HS-grad,United-States,Self-emp-not-inc,Exec-managerial,<=50K
+568,Male,52 ~ 53,White,Married-civ-spouse,Bachelors,United-States,Self-emp-inc,Sales,<=50K
+569,Male,46,White,Married-civ-spouse,Prof-school,United-States,Private,Prof-specialty,>50K
+570,Female,22 ~ 23,White,Never-married,Bachelors,United-States,Private,Sales,<=50K
+571,Female,45 ~ 52,Black,Divorced & Widowed,11th,United-States,Private,Other-service,<=50K
+572,Female,57 ~ 65,Black,Widowed,9th,United-States,Private,Priv-house-serv,<=50K
+573,Male,28 ~ 29,White,Married-civ-spouse,Assoc-voc,United-States,Private,Transport-moving,<=50K
+574,Male,47 ~ 49,White,Married-spouse-absent,9th,El-Salvador & United-States,Private,Handlers-cleaners,<=50K
+575,Male,21 ~ 30,Black,Never-married,HS-grad,United-States,Private,Farming-fishing,<=50K
+576,Male,33 ~ 34,White,Married-civ-spouse,HS-grad,United-States,Private,Sales,>50K
+577,Male,29 ~ 38,White,Married-civ-spouse,HS-grad,United-States,Self-emp-not-inc,Sales,<=50K
+578,Male,33,White,Married-civ-spouse,Some-college,United-States,Private,Exec-managerial,>50K
+579,Male,49 ~ 51,White,Married-civ-spouse,Bachelors,United-States,Private,Sales,>50K
+580,Female,47 ~ 48,Black,Never-married,Some-college,United-States,Private & Self-emp-not-inc,Adm-clerical & Other-service,<=50K
+581,Female,47 ~ 49,Black,Separated,10th,United-States,Local-gov,Adm-clerical & Other-service,<=50K
+582,Male,43,White,Married-civ-spouse,Some-college,United-States,Private,Craft-repair,>50K
+583,Female,30 ~ 38,Black,Married-civ-spouse,Bachelors,United-States,Private,Adm-clerical,>50K
+584,Male,58 ~ 76,White,Married-civ-spouse,HS-grad,United-States,Self-emp-not-inc,Craft-repair,<=50K
+585,Female,19 ~ 20,White,Never-married,HS-grad,United-States,Private,Other-service,<=50K
+586,Male,21,White,Never-married,Bachelors,United-States,Private,Handlers-cleaners,<=50K
+587,Male,33,White,Married-civ-spouse,Bachelors,United-States,Private,Exec-managerial,>50K
+588,Male,47,White,Married-civ-spouse,5th-6th,Cuba & United-States,Private & Self-emp-inc,Transport-moving,<=50K
+589,Male,52,White,Married-civ-spouse,Doctorate,United-States,Self-emp-not-inc,Prof-specialty,>50K
+590,Male,26,White,Divorced & Never-married,HS-grad,United-States,Private,Craft-repair & Tech-support,<=50K
+591,Male,40 ~ 60,White,Married-civ-spouse,HS-grad,United-States,Private,Craft-repair,<=50K
+592,Male,21,White,Never-married,Some-college,United-States,Private,Handlers-cleaners,<=50K
+593,Male,36,White,Married-civ-spouse,Some-college,United-States,Private,Craft-repair & Sales,>50K
+594,Male,31,White,Married-civ-spouse,Some-college,United-States,Private,Craft-repair,<=50K
+595,Male,50 ~ 57,White,Divorced & Separated,Doctorate,United-States,Self-emp-inc,Prof-specialty,>50K
+596,Female,28 ~ 31,White,Divorced,HS-grad,United-States,Local-gov & Private,Adm-clerical,<=50K
+597,Male,53 ~ 71,White,Married-civ-spouse,HS-grad,United-States,Private,Craft-repair,<=50K
+598,Male,30 ~ 46,White,Married-civ-spouse,Bachelors,United-States,State-gov,Tech-support,>50K
+599,Male,18 ~ 20,White,Never-married,Some-college,United-States,Private,Other-service,<=50K
+600,Male,23 ~ 24,White,Never-married,HS-grad,United-States,Private,Exec-managerial,<=50K
+601,Male,30 ~ 35,Asian-Pac-Islander,Married-civ-spouse,Doctorate,India & Taiwan,Private & State-gov,Prof-specialty,>50K
+602,Female,36 ~ 38,White,Separated & Widowed,Some-college,United-States,State-gov,Exec-managerial,<=50K
+603,Female,27,White,Never-married,HS-grad,United-States,Private,Machine-op-inspct,<=50K
+604,Female,29 ~ 37,Asian-Pac-Islander,Never-married,Some-college,Philippines,Private & State-gov,Adm-clerical & Other-service,<=50K
+605,Male,34 ~ 35,White,Married-civ-spouse,HS-grad,United-States,Private,Craft-repair,<=50K
+606,Male,44 ~ 46,Black & White,Married-civ-spouse,7th-8th,United-States,Private,Craft-repair,<=50K
+607,Male,43,White,Married-civ-spouse,HS-grad,United-States,Private,Machine-op-inspct & Tech-support,>50K
+608,Male,44 ~ 58,Black & White,Married-civ-spouse,12th,United-States,Self-emp-not-inc,Handlers-cleaners,>50K
+609,Male,35 ~ 46,White,Never-married,Masters,United-States,Private,Sales,<=50K
+610,Male,22 ~ 27,White,Never-married,Some-college,United-States,Private,Prof-specialty,<=50K
+611,Male,36 ~ 43,White,Never-married,Masters,United-States,Local-gov,Prof-specialty,<=50K
+612,Female,17 ~ 20,White,Never-married,Some-college,United-States,Private,Sales,<=50K
+613,Female,41 ~ 42,White,Divorced & Married-spouse-absent,Assoc-acdm,United-States,Private,Craft-repair & Prof-specialty,>50K
+614,Male,27 ~ 36,White,Married-civ-spouse,Some-college,United-States,State-gov,Protective-serv & Transport-moving,<=50K
+615,Male,42 ~ 46,Black,Married-civ-spouse,HS-grad,United-States,Private,Craft-repair & Prof-specialty,>50K
+616,Male,21 ~ 24,White,Never-married,9th,United-States,Private,Machine-op-inspct,<=50K
+617,Male,48 ~ 50,White,Divorced,Some-college,United-States,Federal-gov,Exec-managerial,<=50K
+618,Male,17 ~ 25,White,Never-married,11th,United-States,Self-emp-not-inc,Farming-fishing,<=50K
+619,Male,33 ~ 46,White,Married-civ-spouse,Bachelors,United-States,Private,Exec-managerial,>50K
+620,Male,50,White,Married-civ-spouse,HS-grad,United-States,Self-emp-inc,Sales,>50K
+621,Female,21 ~ 22,White,Never-married,HS-grad,United-States,Private,Sales,<=50K
+622,Male,17,White,Never-married,12th,United-States,Private,Other-service,<=50K
+623,Male,32,White,Married-civ-spouse,Some-college,Mexico & Philippines,Private,Adm-clerical,<=50K
+624,Male,31 ~ 32,White,Never-married,HS-grad,United-States,Private,Craft-repair,<=50K
+625,Male,58 ~ 67,White,Widowed,HS-grad,United-States,Private & Self-emp-not-inc,Exec-managerial,<=50K
+626,Male,29,White,Never-married,HS-grad,United-States,Local-gov,Protective-serv,<=50K
+627,Male,37,White,Married-civ-spouse,Assoc-voc,Portugal & United-States,Private,Craft-repair,>50K
+628,Male,31 ~ 34,White,Married-civ-spouse,HS-grad,United-States,Self-emp-not-inc,Craft-repair,>50K
+629,Male,23 ~ 36,Black,Separated,Some-college,United-States,Local-gov,Exec-managerial,<=50K
+630,Female,18 ~ 37,White,Divorced & Never-married,11th,United-States,State-gov,Adm-clerical,<=50K
+631,Female,34 ~ 36,White,Divorced,HS-grad,United-States,Private,Exec-managerial,<=50K
+632,Female,44 ~ 45,White,Married-civ-spouse,Bachelors,United-States,Local-gov & State-gov,Prof-specialty,<=50K
+633,Male,41 ~ 43,White,Never-married,Masters,Dominican-Republic & United-States,Private,Exec-managerial,<=50K
+634,Male,21 ~ 26,White,Never-married,HS-grad,United-States,Private,Other-service,<=50K
+635,Male,31 ~ 54,White,Married-civ-spouse,Some-college,United-States,Local-gov,Farming-fishing,<=50K
+636,Female,23 ~ 24,Black,Never-married,Some-college,United-States,Private,Machine-op-inspct,<=50K
+637,Male,42,White,Married-civ-spouse,Some-college,United-States,Private,Prof-specialty,<=50K
+638,Male,20 ~ 29,White,Never-married,Some-college,United-States,Private,Prof-specialty,<=50K
+639,Female,19 ~ 23,White,Never-married,Bachelors,United-States,State-gov,Tech-support,<=50K
+640,Male,35 ~ 39,White,Never-married,Masters,United-States,Private,Prof-specialty,>50K
+641,Male,31 ~ 36,White,Married-civ-spouse,Masters,United-States,Private,Tech-support,>50K
+642,Female,26 ~ 30,White,Never-married,Bachelors,Poland & United-States,Private,Prof-specialty,<=50K
+643,Female,17 ~ 19,White,Never-married,HS-grad,United-States,Private,Sales,<=50K
+644,Male,36 ~ 43,White,Never-married,Bachelors,United-States,Local-gov,Prof-specialty,<=50K
+645,Female,31,White,Never-married & Widowed,Bachelors,Cuba & United-States,Private,Sales,<=50K
+646,Male,20 ~ 21,White,Never-married,Some-college,United-States,Private,Handlers-cleaners,<=50K
+647,Male,31 ~ 34,White,Married-civ-spouse,Some-college,United-States,Self-emp-not-inc,Craft-repair,<=50K
+648,Female,43 ~ 46,White,Divorced,Doctorate,United-States,Private,Prof-specialty,>50K
+649,Female,43 ~ 44,White,Divorced,Bachelors,United-States,Private,Adm-clerical & Exec-managerial,>50K
+650,Male,36 ~ 40,Black,Married-civ-spouse,12th,Jamaica & United-States,Private,Other-service,<=50K
+651,Male,37 ~ 45,Black,Never-married,Some-college,United-States,Private,Exec-managerial & Sales,<=50K
+652,Male,40 ~ 60,White,Married-civ-spouse,HS-grad,United-States,Private,Craft-repair,<=50K
+653,Male,18 ~ 20,White,Never-married,11th,United-States,Private,Other-service,<=50K
+654,Male,20 ~ 28,White,Married-civ-spouse,Bachelors,United-States,Private,Machine-op-inspct & Prof-specialty,<=50K
+655,Female,34 ~ 36,Black,Divorced,Some-college,United-States,Private,Adm-clerical & Priv-house-serv,<=50K
+656,Male,40,White,Married-civ-spouse,Assoc-voc,United-States,Private,Prof-specialty & Tech-support,<=50K
+657,Female,36 ~ 40,White,Divorced,Bachelors,Honduras & United-States,Local-gov,Adm-clerical & Other-service,<=50K
+658,Female & Male,31 ~ 42,Black,Separated,HS-grad,United-States,Private,Other-service,<=50K
+659,Male,33 ~ 36,White,Married-civ-spouse,HS-grad,United-States,Private,Machine-op-inspct & Prof-specialty,<=50K
+660,Female,19 ~ 23,White,Never-married,HS-grad,United-States,State-gov,Tech-support,<=50K
+661,Female,22 ~ 23,White,Never-married,Some-college,United-States,Private,Sales,<=50K
+662,Male,34,White,Married-civ-spouse,Bachelors,United-States,Private,Exec-managerial,>50K
+663,Male,33,White,Never-married,HS-grad,United-States,Private & Self-emp-not-inc,Other-service,<=50K
+664,Male,41,White,Married-civ-spouse,HS-grad,United-States,Private,Craft-repair,<=50K
+665,Male,29,White,Never-married,Bachelors,United-States,Private,Prof-specialty,<=50K
+666,Male,38 ~ 50,White,Married-civ-spouse,HS-grad,United-States,Local-gov,Exec-managerial,>50K
+667,Male,42 ~ 43,White,Married-civ-spouse,Bachelors,United-States,Private,Exec-managerial,>50K
+668,Female,44,White,Married-civ-spouse,HS-grad,United-States,Private,Adm-clerical & Sales,<=50K
+669,Female,19 ~ 20,White,Never-married,Some-college,United-States,Private,Other-service,<=50K
+670,Male,30 ~ 31,White,Married-civ-spouse,HS-grad,Mexico,Private,Other-service,<=50K
+671,Female,23 ~ 24,White,Never-married,Some-college,United-States,Private,Other-service,<=50K
+672,Female,17 ~ 55,Asian-Pac-Islander,Divorced & Never-married,Some-college,United-States,Private,Adm-clerical,<=50K
+673,Male,23 ~ 41,White,Married-civ-spouse,Assoc-voc,United-States,Private,Adm-clerical & Transport-moving,<=50K
+674,Female,20 ~ 25,White,Never-married,Assoc-voc,United-States,Private,Other-service,<=50K
+675,Male,34 ~ 35,White,Married-civ-spouse,Some-college,United-States,Private,Craft-repair,<=50K
+676,Female,36 ~ 37,Black,Never-married,Some-college,United-States,Private,Sales,<=50K
+677,Male,41 ~ 43,White,Married-civ-spouse,Bachelors,United-States,State-gov,Craft-repair & Prof-specialty,<=50K
+678,Female,48 ~ 56,Black,Divorced & Widowed,HS-grad,United-States,Private,Other-service,<=50K
+679,Male,42 ~ 46,White,Married-civ-spouse,Bachelors,United-States,Private,Machine-op-inspct & Tech-support,>50K
+680,Female,19 ~ 25,White,Never-married,Some-college,United-States,Private,Other-service,<=50K
+681,Male,44 ~ 55,White,Married-civ-spouse,HS-grad,United-States,Private & Self-emp-not-inc,Transport-moving,<=50K
+682,Female,42 ~ 49,White,Never-married,Masters,United-States,Private,Exec-managerial,>50K
+683,Male,26,White,Divorced & Never-married,Assoc-voc,United-States,Private,Craft-repair & Tech-support,<=50K
+684,Male,17,White,Never-married,12th,United-States,Private,Handlers-cleaners,<=50K
+685,Female,42 ~ 43,White,Married-civ-spouse,Bachelors,United-States,Local-gov & State-gov,Prof-specialty,>50K
+686,Male,43 ~ 55,White,Married-civ-spouse,HS-grad,United-States,Private,Transport-moving,>50K
+687,Female,32,Black,Never-married,Some-college,United-States,Private,Adm-clerical & Other-service,<=50K
+688,Male,29 ~ 30,Black,Never-married,11th,Haiti & United-States,Private,Craft-repair,<=50K
+689,Male,27 ~ 46,White,Married-civ-spouse,Bachelors,United-States,Federal-gov & State-gov,Craft-repair & Prof-specialty,<=50K
+690,Male,29 ~ 34,White,Married-civ-spouse,Bachelors,United-States,State-gov,Exec-managerial,>50K
+691,Male,22 ~ 27,White,Never-married,Bachelors,United-States,Private,Prof-specialty,<=50K
+692,Male,55 ~ 58,White,Married-civ-spouse,10th,United-States,Self-emp-not-inc,Craft-repair,<=50K
+693,Male,23 ~ 29,White,Never-married,HS-grad,United-States,Private,Adm-clerical & Transport-moving,<=50K
+694,Male,19 ~ 39,White,Never-married,HS-grad,United-States,Private,Handlers-cleaners,<=50K
+695,Male,27 ~ 29,Amer-Indian-Eskimo & White,Never-married,Assoc-voc,United-States,Private,Craft-repair,<=50K
+696,Male,54 ~ 55,White,Married-civ-spouse,HS-grad,United-States,Private,Transport-moving,>50K
+697,Female,33 ~ 53,White,Never-married,Bachelors,United-States,Local-gov,Machine-op-inspct & Prof-specialty,<=50K
+698,Female,36 ~ 46,White,Married-civ-spouse,HS-grad,United-States,Federal-gov,Adm-clerical,>50K
+699,Male,37 ~ 44,Black,Never-married,HS-grad,United-States,Local-gov & Private,Farming-fishing & Other-service,<=50K
+700,Female,36 ~ 43,White,Never-married,HS-grad,Poland & United-States,Private,Other-service,<=50K
+701,Female,42 ~ 59,White,Married-civ-spouse,HS-grad,United-States,Local-gov,Adm-clerical,>50K
+702,Male,34 ~ 44,White,Divorced,HS-grad,Portugal & United-States,Local-gov,Protective-serv,<=50K
+703,Male,53 ~ 63,White,Married-civ-spouse,Doctorate,United-States,Self-emp-inc,Exec-managerial,>50K
+704,Male,51 ~ 55,White,Never-married,Bachelors,United-States,Private,Sales,>50K
+705,Female,30 ~ 60,White,Divorced & Never-married & Separated,10th,United-States,Private,Other-service,<=50K
+706,Male,20 ~ 31,White,Married-spouse-absent & Never-married,Some-college,United-States,State-gov,Other-service,<=50K
+707,Female,22 ~ 52,White,Married-civ-spouse,Some-college,Germany & United-States,Private,Sales,<=50K
+708,Female,47 ~ 58,White,Divorced,Bachelors,United-States,Self-emp-not-inc,Sales,<=50K
+709,Male,29 ~ 32,White,Never-married,HS-grad,United-States,Private,Machine-op-inspct & Prof-specialty,<=50K
+710,Female,26 ~ 31,White,Never-married,Some-college,United-States,Private & Self-emp-inc,Farming-fishing,<=50K
+711,Male,29 ~ 37,White,Divorced & Separated,5th-6th,Guatemala & United-States,Private,Farming-fishing,<=50K
+712,Male,31 ~ 50,White,Divorced,HS-grad,United-States,Private,Craft-repair,<=50K
+713,Female,34 ~ 37,White,Married-civ-spouse,Assoc-voc,United-States,Private,Tech-support,>50K
+714,Male,51 ~ 55,White,Never-married,HS-grad,United-States,Private,Sales,<=50K
+715,Male,23 ~ 24,White,Divorced & Never-married,Assoc-voc,United-States,Local-gov & State-gov,Tech-support,<=50K
+716,Female,31 ~ 36,White,Divorced,Some-college,United-States,Private,Adm-clerical,<=50K
+717,Male,42 ~ 43,White,Married-civ-spouse,Bachelors,United-States,Private,Sales,>50K
+718,Male,32 ~ 54,White,Never-married,Some-college,United-States,Private,Tech-support,<=50K
+719,Female,24 ~ 28,White,Never-married,Assoc-voc,United-States,Private,Machine-op-inspct,<=50K
+720,Male,40 ~ 41,White,Married-civ-spouse,Assoc-voc,United-States,Private,Exec-managerial,>50K
+721,Male,39 ~ 41,White,Married-civ-spouse,Some-college,United-States,Self-emp-not-inc,Exec-managerial,<=50K
+722,Female,19 ~ 40,Black & Other,Never-married,Bachelors,United-States,Private,Machine-op-inspct & Sales,>50K
+723,Female,41 ~ 42,Black,Divorced,Some-college,United-States,Private,Adm-clerical & Sales,<=50K
+724,Male,41 ~ 61,White,Married-civ-spouse,HS-grad,United-States,Self-emp-inc & Self-emp-not-inc,Farming-fishing,<=50K
+725,Male,18 ~ 19,White,Never-married,12th,United-States,Private,Machine-op-inspct,<=50K
+726,Male,48 ~ 55,White,Married-civ-spouse,Assoc-voc,United-States,Private,Tech-support,>50K
+727,Male,41,White,Married-civ-spouse,Bachelors,United-States,Private & Self-emp-inc,Tech-support,<=50K
+728,Female,22 ~ 23,White,Never-married,HS-grad,United-States,Private,Sales,<=50K
+729,Male,60 ~ 61,White,Married-civ-spouse,HS-grad,United-States,Private,Transport-moving,>50K
+730,Male,22 ~ 26,Black,Never-married,Some-college,United-States,Private,Other-service,<=50K
+731,Male,61 ~ 62,White,Married-civ-spouse,HS-grad,United-States,Private,Machine-op-inspct,<=50K
+732,Male,25 ~ 58,Black,Divorced & Never-married,HS-grad,United-States,Private,Machine-op-inspct,<=50K
+733,Male,46 ~ 70,White,Never-married,Masters,United-States,Private,Tech-support,>50K
+734,Male,43,White,Married-civ-spouse,Bachelors,England & United-States,Private,Exec-managerial,>50K
+735,Male,25 ~ 43,White,Divorced,Assoc-acdm,United-States,Private,Craft-repair,<=50K
+736,Male,19 ~ 24,Black,Never-married,HS-grad,United-States,Private,Other-service,<=50K
+737,Male,60 ~ 68,White,Never-married,11th,United-States,Self-emp-not-inc,Farming-fishing,<=50K
+738,Female,31 ~ 36,White,Divorced,HS-grad,United-States,Private,Adm-clerical,<=50K
+739,Female,17 ~ 19,White,Never-married,11th,United-States,Private,Sales,<=50K
+740,Male,32,White,Married-civ-spouse,HS-grad,United-States,Private,Craft-repair,>50K
+741,Male,33,White,Married-civ-spouse,Bachelors,United-States,Private,Prof-specialty,>50K
+742,Male,62 ~ 64,White,Married-civ-spouse,Bachelors,United-States,Private,Prof-specialty,>50K
+743,Male,20 ~ 22,White,Never-married,HS-grad,United-States,Private,Transport-moving,<=50K
+744,Female,30 ~ 60,White,Divorced & Never-married & Separated,HS-grad,United-States,Private,Other-service,<=50K
+745,Male,43 ~ 45,White,Divorced,Some-college,United-States,Private,Exec-managerial,<=50K
+746,Male,22 ~ 23,White,Never-married,Some-college,United-States,Private,Adm-clerical & Transport-moving,<=50K
+747,Male,17,White,Never-married,10th,United-States,Private,Adm-clerical & Farming-fishing,<=50K
+748,Female,47,White,Married-civ-spouse,HS-grad,Italy,Private & Self-emp-not-inc,Adm-clerical & Other-service,<=50K
+749,Female,34 ~ 41,White,Never-married,Assoc-voc,United-States,Private,Prof-specialty,<=50K
+750,Male,55 ~ 56,White,Married-civ-spouse,Some-college,United-States,Private,Craft-repair,>50K
+751,Male,41 ~ 64,White,Married-civ-spouse,HS-grad,United-States,Private,Transport-moving,<=50K
+752,Male,47,White,Married-civ-spouse,HS-grad,Cuba & United-States,Private & Self-emp-inc,Transport-moving,>50K
+753,Male,48 ~ 49,White,Divorced & Never-married,Assoc-voc,United-States,Private,Adm-clerical,<=50K
+754,Female,30 ~ 31,White,Never-married,Masters,United-States,Private,Prof-specialty,<=50K
+755,Male,29,White,Divorced & Never-married,Assoc-voc,United-States,Private,Tech-support,<=50K
+756,Female,30 ~ 31,White,Never-married & Widowed,HS-grad,United-States,Private,Adm-clerical,<=50K
+757,Male,29 ~ 32,White,Married-civ-spouse,HS-grad,United-States,Private,Exec-managerial,<=50K
+758,Male,57 ~ 60,Black & White,Widowed,HS-grad,United-States,Private,Transport-moving,>50K
+759,Female,51 ~ 62,White,Widowed,HS-grad,United-States,Private,Other-service & Prof-specialty,<=50K
+760,Female,39 ~ 43,White,Separated,HS-grad,United-States,Private,Machine-op-inspct & Prof-specialty,<=50K
+761,Male,39 ~ 43,White,Divorced & Never-married,Some-college,United-States,Private,Adm-clerical,<=50K
+762,Male,24 ~ 27,White,Never-married,Bachelors,United-States,Private & Self-emp-inc,Sales,<=50K
+763,Female,53,White,Married-civ-spouse,Some-college,United-States,Private,Adm-clerical,>50K
+764,Male,25 ~ 26,White,Never-married,Some-college,United-States,Private,Handlers-cleaners,<=50K
+765,Male,52 ~ 73,White,Married-civ-spouse,HS-grad,United-States,Self-emp-not-inc,Exec-managerial,<=50K
+766,Male,55 ~ 57,White,Married-civ-spouse,HS-grad,United-States,Private,Machine-op-inspct & Prof-specialty,<=50K
+767,Male,25,White,Divorced & Separated,HS-grad,United-States,Private,Adm-clerical,<=50K
+768,Female,34 ~ 41,White,Divorced,Bachelors,United-States,Private,Prof-specialty,>50K
+769,Male,20 ~ 24,White,Never-married,Bachelors,United-States,Private,Exec-managerial & Sales,<=50K
+770,Male,63 ~ 65,Other & White,Widowed,HS-grad,United-States,Private,Farming-fishing & Other-service,<=50K
+771,Male,17 ~ 18,White,Never-married,11th,United-States,Private,Sales,<=50K
+772,Male,34 ~ 35,White,Married-civ-spouse,Some-college,United-States,Private,Craft-repair,<=50K
+773,Male,51,White,Married-civ-spouse,Some-college,United-States,Private,Prof-specialty,>50K
+774,Female,62 ~ 66,White,Widowed,Bachelors,United-States,Local-gov,Prof-specialty,<=50K
+775,Male,55 ~ 56,White,Married-civ-spouse,HS-grad,United-States,Private,Craft-repair,>50K
+776,Male,43 ~ 45,White,Divorced,Some-college,United-States,Private,Prof-specialty,<=50K
+777,Female,36 ~ 40,White,Divorced,HS-grad,Honduras & United-States,Local-gov,Adm-clerical & Other-service,<=50K
+778,Male,37,White,Married-civ-spouse,Bachelors,United-States,Private & Self-emp-not-inc,Exec-managerial,>50K
+779,Male,37 ~ 39,White,Married-civ-spouse,Bachelors,United-States,Private,Craft-repair,<=50K
+780,Male,31 ~ 32,White,Never-married,HS-grad,United-States,Private,Craft-repair,<=50K
+781,Female,61 ~ 73,White,Widowed,Masters,United-States,Private,Other-service & Prof-specialty,>50K
+782,Female,26,White,Divorced,Assoc-voc,United-States,Private & State-gov,Adm-clerical,<=50K
+783,Male,45 ~ 46,White,Married-civ-spouse,HS-grad,United-States,Self-emp-not-inc,Sales,<=50K
+784,Female,24 ~ 26,White,Never-married,Bachelors,United-States,Private,Prof-specialty & Tech-support,<=50K
+785,Male,28 ~ 48,White,Divorced & Never-married,Doctorate,United-States,State-gov,Prof-specialty,>50K
+786,Male,34 ~ 42,White,Never-married,HS-grad,United-States,Private,Transport-moving,<=50K
+787,Female,26 ~ 34,White,Never-married,HS-grad,United-States,Federal-gov & Local-gov,Adm-clerical,<=50K
+788,Male,35 ~ 59,White,Married-civ-spouse,HS-grad,Puerto-Rico & United-States,Private,Other-service,>50K
+789,Female,34 ~ 41,White,Never-married,Bachelors,United-States,Private,Prof-specialty,<=50K
+790,Female,42 ~ 49,White,Never-married,Bachelors,United-States,Private,Exec-managerial,>50K
+791,Female,18 ~ 19,White,Never-married,11th,United-States,Private,Adm-clerical,<=50K
+792,Male,39 ~ 43,White,Married-civ-spouse,HS-grad,Mexico & United-States,Private,Farming-fishing,<=50K
+793,Male,48 ~ 49,White,Married-civ-spouse,11th,United-States,Private,Exec-managerial,<=50K
+794,Male,28 ~ 37,White,Married-civ-spouse,Some-college,United-States,Self-emp-inc,Exec-managerial,<=50K
+795,Male,28 ~ 33,White,Married-civ-spouse,HS-grad,United-States,Private,Machine-op-inspct & Prof-specialty,<=50K
+796,Female,24 ~ 28,White,Never-married,Some-college,United-States,Private,Sales,<=50K
+797,Male,20 ~ 21,Amer-Indian-Eskimo & White,Never-married,10th,United-States,Private,Handlers-cleaners,<=50K
+798,Male,17 ~ 20,White,Never-married,11th,United-States,Private,Sales,<=50K
+799,Male,39 ~ 43,White,Married-civ-spouse,Some-college,Mexico & United-States,Private,Farming-fishing,>50K
+800,Male,29,White,Separated,Bachelors,United-States,Private & Self-emp-not-inc,Machine-op-inspct & Prof-specialty,<=50K
+801,Male,44 ~ 57,White,Married-civ-spouse,Bachelors,United-States,Private,Exec-managerial & Handlers-cleaners & Transport-moving,>50K
+802,Male,24 ~ 30,White,Never-married,Some-college,United-States,Private,Transport-moving,<=50K
+803,Male,71 ~ 77,White,Married-civ-spouse,Masters,United-States,Self-emp-not-inc,Sales,>50K
+804,Male,51 ~ 52,Asian-Pac-Islander & White,Married-civ-spouse,Bachelors,China & United-States,Self-emp-not-inc,Sales,>50K
+805,Female & Male,54 ~ 55,Black,Divorced & Separated,5th-6th,United-States,Private,Other-service,<=50K
+806,Male,40 ~ 41,White,Married-civ-spouse,Bachelors,United-States,Private,Exec-managerial,>50K
+807,Female,23 ~ 34,Black,Divorced & Never-married,HS-grad,United-States,Private,Handlers-cleaners & Sales,<=50K
+808,Female,38 ~ 49,White,Divorced & Separated,Assoc-voc,United-States,Private,Adm-clerical,<=50K
+809,Male,23 ~ 41,White,Married-civ-spouse,HS-grad,United-States,Private,Adm-clerical & Transport-moving,>50K
+810,Female,19 ~ 20,White,Never-married,HS-grad,United-States,Private,Adm-clerical,<=50K
+811,Female,46 ~ 49,White,Divorced,9th,United-States,Private,Machine-op-inspct,<=50K
+812,Male,32,White,Married-civ-spouse,Bachelors,Mexico & Philippines,Private,Adm-clerical,>50K
+813,Male,26 ~ 27,White,Married-civ-spouse,HS-grad,United-States,Private,Craft-repair,<=50K
+814,Male,38 ~ 42,White,Married-civ-spouse,Bachelors,United-States,Private,Sales,>50K
+815,Female,33,White,Married-civ-spouse,Some-college,United-States,Private,Craft-repair,<=50K
+816,Male,23 ~ 24,White,Never-married,Bachelors,United-States,Private,Exec-managerial,<=50K
+817,Male,54 ~ 71,Black,Married-civ-spouse & Separated,HS-grad,United-States,Self-emp-not-inc,Sales,<=50K
+818,Female,29,White,Divorced & Never-married,Assoc-voc,United-States,Private,Tech-support,<=50K
+819,Male,35,White,Never-married,Bachelors,United-States,Private & Self-emp-not-inc,Exec-managerial,<=50K
+820,Female,28 ~ 52,Asian-Pac-Islander,Married-civ-spouse & Widowed,Assoc-voc,India,Private,Adm-clerical & Other-service,<=50K
+821,Male,37 ~ 38,White,Married-civ-spouse,Bachelors,United-States,Private,Prof-specialty,>50K
+822,Male,42 ~ 63,White,Married-civ-spouse,Prof-school,United-States,Self-emp-not-inc,Farming-fishing,>50K
+823,Male,40,White,Married-civ-spouse,Masters,United-States,Private,Prof-specialty,<=50K
+824,Male,38 ~ 47,White,Divorced,Some-college,United-States,Private,Sales,<=50K
+825,Female,21 ~ 22,White,Never-married,Bachelors,United-States,Private,Exec-managerial,<=50K
+826,Male,30 ~ 31,White,Married-civ-spouse,Bachelors,Jamaica & United-States,Private,Exec-managerial,>50K
+827,Male,24 ~ 28,White,Married-civ-spouse,HS-grad,United-States,Private,Tech-support,<=50K
+828,Male,62 ~ 63,White,Married-civ-spouse,7th-8th,United-States,Local-gov,Other-service & Transport-moving,<=50K
+829,Male,50 ~ 51,White,Married-civ-spouse,9th,United-States,Self-emp-not-inc,Craft-repair,<=50K
+830,Female,22,White,Never-married,HS-grad,United-States,Private,Handlers-cleaners,<=50K
+831,Male,35 ~ 43,White,Never-married,HS-grad,United-States,Private & Self-emp-not-inc,Sales,<=50K
+832,Female,46 ~ 49,White,Divorced,HS-grad,United-States,Private,Machine-op-inspct,<=50K
+833,Male,37 ~ 42,White,Divorced,Some-college,United-States,Private,Machine-op-inspct,<=50K
+834,Male,24 ~ 25,Black,Married-spouse-absent & Never-married,Bachelors,United-States,Private,Prof-specialty,<=50K
+835,Male,31 ~ 37,White,Divorced,HS-grad,United-States,Private & Self-emp-not-inc,Exec-managerial & Handlers-cleaners,<=50K
+836,Male,53,White,Married-civ-spouse,Some-college,United-States,Private,Machine-op-inspct & Tech-support,<=50K
+837,Male,27,White,Never-married,HS-grad,United-States,Private,Sales,<=50K
+838,Male,35 ~ 38,White,Divorced,Some-college,United-States,Private,Craft-repair,<=50K
+839,Male,53 ~ 58,White,Married-civ-spouse,10th,United-States,Self-emp-not-inc,Farming-fishing,<=50K
+840,Male,34,White,Never-married,Some-college,United-States,Private,Craft-repair & Transport-moving,<=50K
+841,Male,23 ~ 32,Black,Never-married,HS-grad,United-States,Private,Sales,<=50K
+842,Male,37 ~ 39,White,Married-civ-spouse,Bachelors,United-States,Private,Exec-managerial,>50K
+843,Female,37 ~ 43,Asian-Pac-Islander & White,Married-civ-spouse,Masters,South & United-States,Private,Adm-clerical & Prof-specialty,<=50K
+844,Male,64 ~ 67,Asian-Pac-Islander & White,Married-civ-spouse,HS-grad,United-States,Self-emp-inc,Exec-managerial,>50K
+845,Male,50 ~ 81,White,Married-civ-spouse,HS-grad,United-States,Self-emp-not-inc,Exec-managerial,<=50K
+846,Male,21 ~ 26,White,Never-married,Some-college,United-States,Private,Other-service,<=50K
+847,Male,23,White,Never-married,Some-college,United-States,Private,Sales,<=50K
+848,Male,25 ~ 52,White,Divorced & Never-married,Some-college,United-States,Private,Transport-moving,<=50K
+849,Female,42 ~ 49,White,Married-civ-spouse,5th-6th,Mexico & United-States,Private,Craft-repair & Machine-op-inspct,<=50K
+850,Female,30 ~ 38,Black,Married-civ-spouse,Some-college,United-States,Private,Adm-clerical,<=50K
+851,Male,31 ~ 32,White,Married-civ-spouse,HS-grad,United-States,Private,Machine-op-inspct,<=50K
+852,Male,35 ~ 40,White,Married-civ-spouse,HS-grad,United-States,Private,Machine-op-inspct & Prof-specialty,<=50K
+853,Male,51 ~ 52,White,Married-civ-spouse,Masters,United-States,Private,Exec-managerial,>50K
+854,Female,22 ~ 23,White,Never-married,Some-college,United-States,Private,Sales,<=50K
+855,Female,33 ~ 34,White,Married-spouse-absent & Never-married,1st-4th,Guatemala & United-States,Private,Adm-clerical & Priv-house-serv,<=50K
+856,Male,37 ~ 42,White,Divorced,HS-grad,United-States,Private,Machine-op-inspct,<=50K
+857,Male,51 ~ 59,White,Married-civ-spouse,Preschool,United-States,Local-gov,Other-service & Transport-moving,<=50K
+858,Female,23 ~ 24,Asian-Pac-Islander & White,Married-civ-spouse,HS-grad,Laos & Mexico,Private,Adm-clerical,<=50K
+859,Male,37 ~ 61,White,Married-civ-spouse,11th,United-States,Private,Machine-op-inspct,>50K
+860,Male,37,White,Married-civ-spouse,HS-grad,United-States,Private,Craft-repair,>50K
+861,Female,46 ~ 47,White,Never-married,Masters,United-States,Private,Prof-specialty,<=50K
+862,Male,36 ~ 41,White,Married-civ-spouse,Prof-school,United-States,Private,Prof-specialty,>50K
+863,Male,33 ~ 36,White,Married-civ-spouse,HS-grad,United-States,Private,Craft-repair,<=50K
+864,Male,31 ~ 52,White,Never-married,Bachelors,United-States,Private,Sales,>50K
+865,Female,27 ~ 31,Amer-Indian-Eskimo & White,Divorced,Assoc-acdm,United-States,Private,Other-service,<=50K
+866,Male,33 ~ 35,Black,Married-civ-spouse,HS-grad,United-States,Private,Machine-op-inspct,<=50K
+867,Male,38,White,Married-civ-spouse,HS-grad,United-States,Self-emp-inc,Exec-managerial,>50K
+868,Female,18 ~ 23,White,Never-married,HS-grad,United-States,Private,Other-service,<=50K
+869,Male,20 ~ 28,White,Married-civ-spouse,HS-grad,United-States,Private,Machine-op-inspct & Prof-specialty,<=50K
+870,Female,44 ~ 54,Black,Divorced & Widowed,Some-college,United-States,Local-gov & Private,Exec-managerial,<=50K
+871,Female,40 ~ 55,White,Divorced & Separated,Some-college,United-States,Private,Adm-clerical,<=50K
+872,Female,26 ~ 36,White,Married-civ-spouse,Bachelors,United-States,Private & Self-emp-inc,Exec-managerial,>50K
+873,Male,22 ~ 43,White,Divorced,Some-college,United-States,Private,Craft-repair,<=50K
+874,Male,38 ~ 44,White,Divorced & Never-married,Some-college,United-States,Self-emp-not-inc,Farming-fishing,<=50K
+875,Female,44 ~ 45,White,Married-civ-spouse,HS-grad,United-States,Local-gov & State-gov,Prof-specialty,>50K
+876,Male,42 ~ 43,White,Married-civ-spouse,Masters,United-States,Private,Exec-managerial,>50K
+877,Female,51 ~ 56,Black,Widowed,7th-8th,United-States,Private,Adm-clerical & Other-service,<=50K
+878,Female,18 ~ 23,White,Never-married,HS-grad,United-States,Private,Other-service,<=50K
+879,Male,51,White,Married-civ-spouse,Some-college,United-States,Private,Exec-managerial,<=50K
+880,Male,44 ~ 46,White,Married-civ-spouse,Some-college,United-States,Self-emp-inc,Sales,>50K
+881,Male,33 ~ 35,White,Divorced,10th,United-States,Local-gov & Private,Transport-moving,<=50K
+882,Male,33 ~ 65,White,Married-civ-spouse,Bachelors,United-States,Self-emp-not-inc,Exec-managerial,>50K
+883,Male,42 ~ 43,White,Married-civ-spouse,Assoc-acdm,United-States,Private,Exec-managerial,>50K
+884,Male,20 ~ 25,White,Married-civ-spouse,Some-college,United-States,Private,Machine-op-inspct & Prof-specialty,<=50K
+885,Female,32 ~ 37,White,Divorced,HS-grad,United-States,Private,Craft-repair & Machine-op-inspct,<=50K
+886,Male,32 ~ 41,White,Married-civ-spouse,Bachelors,Mexico,Private,Craft-repair,<=50K
+887,Female,34 ~ 36,White,Divorced,10th,United-States,Private,Exec-managerial,<=50K
+888,Male,28 ~ 29,White,Married-civ-spouse,HS-grad,United-States,Private,Transport-moving,<=50K
+889,Female,20 ~ 25,White,Never-married,HS-grad,United-States,Private,Other-service,<=50K
+890,Male,35,White,Married-civ-spouse,Some-college,Mexico & United-States,Self-emp-inc,Sales,>50K
+891,Male,55 ~ 58,White,Married-civ-spouse,HS-grad,United-States,Self-emp-not-inc,Craft-repair,<=50K
+892,Male,48 ~ 52,Asian-Pac-Islander,Married-civ-spouse,Bachelors,India & Japan,Private,Exec-managerial,>50K
+893,Male,34 ~ 35,White,Married-civ-spouse,HS-grad,United-States,Private,Craft-repair,>50K
+894,Female,25 ~ 28,White,Never-married,Bachelors,United-States,Private,Tech-support,<=50K
+895,Male,58 ~ 67,White,Widowed,Bachelors,United-States,Private & Self-emp-not-inc,Exec-managerial,>50K
+896,Male,37 ~ 39,White,Married-civ-spouse,HS-grad,United-States,Private,Craft-repair,<=50K
+897,Male,44 ~ 58,White,Never-married,HS-grad,United-States,Private,Transport-moving,<=50K
+898,Female,25 ~ 42,White,Never-married & Separated,Some-college,United-States,Private,Sales,<=50K
+899,Female,21 ~ 22,White,Never-married,Some-college,United-States,Private,Exec-managerial,<=50K
+900,Male,40 ~ 41,White,Married-civ-spouse,Masters,United-States,State-gov,Prof-specialty,>50K
+901,Female,49 ~ 78,Black,Married-spouse-absent & Widowed,HS-grad,Jamaica & United-States,Private,Other-service,<=50K
+902,Male,32 ~ 34,White,Divorced,HS-grad,United-States,Private,Handlers-cleaners & Sales,<=50K
+903,Female,47 ~ 49,White,Never-married,HS-grad,United-States,Private,Adm-clerical,<=50K
+904,Female,20 ~ 22,White,Never-married,Assoc-acdm,United-States,Private,Adm-clerical,<=50K
+905,Male,60 ~ 68,White,Never-married,HS-grad,United-States,Self-emp-not-inc,Farming-fishing,<=50K
+906,Male,45 ~ 46,White,Widowed,HS-grad,United-States,Local-gov & State-gov,Protective-serv,>50K
+907,Female,48 ~ 63,White,Divorced & Widowed,Assoc-voc,United-States,Private,Other-service,<=50K
+908,Female,30 ~ 41,Black,Never-married,HS-grad,United-States,Private,Craft-repair & Machine-op-inspct,<=50K
+909,Female,38 ~ 51,White,Divorced & Never-married,HS-grad,United-States,Private,Adm-clerical,<=50K
+910,Male,44,White,Divorced,HS-grad,United-States,Private,Craft-repair & Machine-op-inspct,<=50K
+911,Female,51 ~ 62,White,Widowed,Some-college,United-States,Private,Other-service & Prof-specialty,<=50K
+912,Male,35 ~ 46,White,Never-married,Bachelors,United-States,Private,Sales,<=50K
+913,Male,41 ~ 43,White,Married-civ-spouse,Assoc-voc,United-States,Private,Machine-op-inspct,<=50K
+914,Male,50 ~ 51,White,Married-civ-spouse,HS-grad,United-States,Self-emp-not-inc,Craft-repair,<=50K
+915,Male,47 ~ 52,White,Married-civ-spouse,HS-grad,United-States,Private,Adm-clerical,>50K
+916,Male,35,White,Never-married,HS-grad,United-States,Private & Self-emp-not-inc,Exec-managerial,<=50K
+917,Male,53 ~ 56,White,Married-civ-spouse,HS-grad,United-States,Private,Exec-managerial,>50K
+918,Male,43 ~ 45,White,Divorced,Masters,United-States,Private,Prof-specialty,<=50K
+919,Male,39 ~ 48,White,Divorced & Never-married,Bachelors,United-States,Federal-gov,Exec-managerial,>50K
+920,Male,40 ~ 45,Black & White,Married-civ-spouse,Some-college,United-States,Private,Machine-op-inspct,<=50K
+921,Male,39,White,Married-civ-spouse,Bachelors,Mexico & United-States,Self-emp-inc,Exec-managerial,>50K
+922,Male,20,White,Never-married,Some-college,United-States,Private,Other-service,<=50K
+923,Male,50,White,Married-civ-spouse,Doctorate,United-States,Private,Machine-op-inspct & Prof-specialty,>50K
+924,Female,28 ~ 38,White,Married-civ-spouse,HS-grad,United-States,State-gov,Prof-specialty,>50K
+925,Female,23 ~ 31,White,Never-married,Bachelors,United-States,Local-gov,Adm-clerical & Prof-specialty,<=50K
+926,Male,31 ~ 38,White,Never-married,HS-grad,United-States,Private,Other-service,<=50K
+927,Male,58,White,Married-civ-spouse,Bachelors,United-States,Private,Adm-clerical,<=50K
+928,Male,34 ~ 66,Black,Separated,HS-grad,United-States,Local-gov & Private,Machine-op-inspct,<=50K
+929,Male,39 ~ 43,White,Married-civ-spouse,HS-grad,United-States,Self-emp-inc,Exec-managerial,>50K
+930,Male,54 ~ 55,White,Married-civ-spouse,HS-grad,United-States,Self-emp-not-inc,Craft-repair,>50K
+931,Male,26 ~ 38,White,Married-civ-spouse,Some-college,Germany & Poland,Private,Sales,<=50K
+932,Female,51 ~ 56,White,Divorced,HS-grad,United-States,Private,Machine-op-inspct,<=50K
+933,Male,34,White,Never-married,Assoc-voc,United-States,Private,Craft-repair & Transport-moving,<=50K
+934,Male,50,White,Married-civ-spouse,HS-grad,United-States,Private,Machine-op-inspct & Prof-specialty,>50K
+935,Male,42,White,Married-civ-spouse,Some-college,United-States,Private & Self-emp-not-inc,Prof-specialty,>50K
+936,Male,38,White,Married-civ-spouse,Masters,United-States,Private,Prof-specialty,<=50K
+937,Male,44 ~ 57,White,Married-civ-spouse,7th-8th,United-States,Private,Exec-managerial & Handlers-cleaners & Transport-moving,<=50K
+938,Female,30 ~ 33,White,Married-civ-spouse,Assoc-voc,United-States,Private,Tech-support,>50K
+939,Female,51 ~ 62,White,Widowed,HS-grad,United-States,Private,Other-service,<=50K
+940,Male,22 ~ 43,White,Divorced,HS-grad,United-States,Private,Craft-repair,<=50K
+941,Male,35 ~ 41,White,Never-married,Some-college,Japan & United-States,Private,Craft-repair,<=50K
+942,Male,43 ~ 48,White,Married-civ-spouse,Masters,United-States,Local-gov,Craft-repair & Prof-specialty,>50K
+943,Female,25 ~ 42,White,Never-married & Separated,HS-grad,United-States,Private,Sales,<=50K
+944,Male,26 ~ 34,White,Married-civ-spouse,Some-college,United-States,Private,Other-service,<=50K
+945,Female,23 ~ 24,Black,Never-married,HS-grad,United-States,Private,Machine-op-inspct,<=50K
+946,Male,56 ~ 57,White,Married-civ-spouse,HS-grad,United-States & Yugoslavia,Private,Other-service,<=50K
+947,Male,44 ~ 45,White,Married-civ-spouse,HS-grad,United-States,Private,Exec-managerial,>50K
+948,Female,48 ~ 50,White,Married-civ-spouse,10th,United-States,Private,Adm-clerical,<=50K
+949,Male,22 ~ 48,Asian-Pac-Islander,Married-spouse-absent & Never-married,Masters,India,Self-emp-inc & Self-emp-not-inc,Prof-specialty & Sales,<=50K
+950,Female,30 ~ 31,White,Never-married & Widowed,Assoc-voc,United-States,Private,Adm-clerical,<=50K
+951,Male,20 ~ 31,White,Married-spouse-absent & Never-married,Assoc-acdm,United-States,State-gov,Other-service,<=50K
+952,Male,27,White,Never-married,Some-college,United-States,Private,Sales,<=50K
+953,Female,32,Black,Never-married,HS-grad,United-States,Private,Adm-clerical & Other-service,<=50K
+954,Male,37 ~ 44,White,Never-married,HS-grad,United-States,Private,Other-service,<=50K
+955,Female,34 ~ 36,Black,Divorced,HS-grad,United-States,Private,Adm-clerical & Priv-house-serv,<=50K
+956,Female,28 ~ 90,White,Never-married,HS-grad,United-States,Private,Other-service,<=50K
+957,Female,23 ~ 25,Black,Never-married,Some-college,United-States,Private,Machine-op-inspct & Tech-support,<=50K
+958,Female,43 ~ 44,White,Divorced,Some-college,United-States,Private,Adm-clerical & Exec-managerial,<=50K
+959,Male,44,White,Married-civ-spouse,Bachelors,United-States,Private,Exec-managerial,>50K
+960,Female,24 ~ 26,White,Never-married,Some-college,United-States,Private,Prof-specialty & Tech-support,<=50K
+961,Male,25 ~ 28,White,Divorced,Prof-school,United-States,Private,Craft-repair & Prof-specialty,<=50K
+962,Male,23 ~ 24,White,Married-civ-spouse,Some-college,United-States,Private,Other-service,<=50K
+963,Female,20 ~ 22,White,Never-married,Some-college,United-States,Private,Sales,<=50K
+964,Male,33 ~ 36,White,Married-civ-spouse,Bachelors,United-States,Private,Prof-specialty,>50K
+965,Male,37 ~ 61,White,Married-civ-spouse,HS-grad,United-States,Private,Machine-op-inspct,<=50K
+966,Male,53 ~ 56,White,Married-civ-spouse,Bachelors,Canada & United-States,Self-emp-not-inc,Sales,>50K
+967,Male,28 ~ 30,White,Married-civ-spouse,Bachelors,United-States,Private,Adm-clerical,>50K
+968,Male,51 ~ 52,Asian-Pac-Islander & White,Married-civ-spouse,Some-college,China & United-States,Self-emp-not-inc,Sales,>50K
+969,Male,38,White,Divorced,Some-college,Iran & United-States,Private,Craft-repair,<=50K
+970,Male,32,White,Married-civ-spouse,Bachelors,United-States,Private,Sales,<=50K
+971,Male,30 ~ 44,White,Married-civ-spouse,12th,United-States,Self-emp-not-inc,Transport-moving,<=50K
+972,Female,31 ~ 41,White,Divorced,Assoc-voc,United-States,Private,Craft-repair,<=50K
+973,Male,30 ~ 49,White,Married-civ-spouse,Masters,United-States,Local-gov,Prof-specialty,>50K
+974,Male,45,White,Married-civ-spouse,HS-grad,United-States,Private,Craft-repair,>50K
+975,Male,42 ~ 43,White,Married-civ-spouse,HS-grad,United-States,Private & Self-emp-not-inc,Exec-managerial,<=50K
+976,Male,37 ~ 61,White,Married-civ-spouse,HS-grad,United-States,Private,Machine-op-inspct,<=50K
+977,Male,39 ~ 54,White,Married-civ-spouse,HS-grad,Mexico,Private,Other-service,<=50K
+978,Female,28 ~ 40,White,Never-married & Separated & Widowed,Assoc-acdm,United-States,Private,Other-service,<=50K
+979,Male,47 ~ 49,White,Married-civ-spouse,Some-college,United-States,Private,Sales,>50K
+980,Male,31 ~ 38,White,Never-married,Some-college,United-States,Private,Other-service,<=50K
+981,Male,32 ~ 35,White,Married-civ-spouse,Prof-school,United-States,Private,Prof-specialty,>50K
+982,Male,35 ~ 36,White,Married-civ-spouse,12th,United-States,Private,Transport-moving,<=50K
+983,Male,30,White,Married-civ-spouse,Bachelors,United-States,Private,Exec-managerial,<=50K
+984,Female,34 ~ 36,White,Divorced,Assoc-acdm,United-States,Private,Tech-support,<=50K
+985,Female,20 ~ 22,White,Never-married,Bachelors,United-States,Local-gov,Adm-clerical & Prof-specialty,<=50K
+986,Male,38 ~ 39,White,Married-civ-spouse,HS-grad,United-States,Private,Craft-repair,>50K
+987,Male,37 ~ 39,White,Married-civ-spouse,HS-grad,United-States,Private,Craft-repair,>50K
+988,Female,48 ~ 58,White,Married-civ-spouse,Doctorate,United-States,Local-gov & State-gov,Prof-specialty,>50K
+989,Male,17,White,Never-married,11th,United-States,Private,Adm-clerical & Farming-fishing,<=50K
+990,Male,19,White,Never-married,Some-college,United-States,Private & Self-emp-not-inc,Craft-repair,<=50K
+991,Female,24 ~ 27,Black,Never-married,Bachelors,United-States,Private,Handlers-cleaners & Sales & Tech-support,<=50K
+992,Male,22 ~ 27,Asian-Pac-Islander,Never-married,Bachelors,Philippines & Taiwan,Private,Craft-repair & Sales,<=50K
+993,Male,40 ~ 60,White,Married-civ-spouse,HS-grad,United-States,Private,Craft-repair,<=50K
+994,Female,42 ~ 43,White,Married-civ-spouse,Assoc-voc,United-States,Local-gov & State-gov,Prof-specialty,>50K
+995,Female,39 ~ 43,White,Separated,Bachelors,United-States,Private,Machine-op-inspct & Prof-specialty,<=50K
+996,Female,19 ~ 41,White,Divorced,HS-grad,United-States,Local-gov & Self-emp-not-inc,Exec-managerial,<=50K
+997,Male,53 ~ 58,White,Married-civ-spouse,HS-grad,United-States,Self-emp-not-inc,Farming-fishing,<=50K
+998,Male,41 ~ 49,White,Married-civ-spouse,Some-college,United-States,Local-gov,Protective-serv,>50K
+999,Male,31 ~ 45,White,Married-civ-spouse,Some-college,United-States,Private,Adm-clerical,<=50K
+1000,Male,30 ~ 31,White,Married-civ-spouse,Assoc-voc,United-States,Private,Transport-moving,<=50K
+1001,Male,32 ~ 51,White,Married-civ-spouse,HS-grad,United-States,Private,Protective-serv,<=50K
+1002,Male,22 ~ 29,White,Never-married,Bachelors,United-States,Private,Exec-managerial & Sales,<=50K
+1003,Male,42,White,Married-civ-spouse,Some-college,United-States,Private,Exec-managerial,>50K
+1004,Male,38,White,Divorced,HS-grad,United-States,Private,Craft-repair,<=50K
+1005,Male,38 ~ 41,White,Married-civ-spouse,Assoc-acdm,Iran & United-States,Federal-gov,Prof-specialty,>50K
+1006,Male,35 ~ 44,White,Never-married,Bachelors,United-States,Private & Self-emp-not-inc,Sales,>50K
+1007,Male,25 ~ 31,Asian-Pac-Islander,Married-spouse-absent & Never-married,Doctorate,China & United-States,Private,Prof-specialty,<=50K
+1008,Male,30 ~ 34,White,Divorced,HS-grad,United-States,Private,Craft-repair & Sales,<=50K
+1009,Male,20 ~ 26,White,Never-married,Some-college,United-States,Private,Adm-clerical,<=50K
+1010,Male,22 ~ 48,Asian-Pac-Islander,Married-spouse-absent & Never-married,Bachelors,India,Self-emp-inc & Self-emp-not-inc,Prof-specialty & Sales,<=50K
+1011,Male,61 ~ 62,White,Married-civ-spouse,10th,United-States,Private,Machine-op-inspct,<=50K
+1012,Female,25 ~ 29,Other & White,Married-civ-spouse,HS-grad,United-States,Private & Self-emp-inc,Exec-managerial & Sales,>50K
+1013,Female,43 ~ 46,White,Divorced,Some-college,United-States,Private,Prof-specialty,<=50K
+1014,Male,41 ~ 45,White,Married-civ-spouse,Bachelors,United-States,Self-emp-inc,Machine-op-inspct & Prof-specialty,>50K
+1015,Male,39,White,Married-civ-spouse,9th,Mexico & United-States,Self-emp-inc,Exec-managerial,<=50K
+1016,Male,41 ~ 53,Black,Married-civ-spouse,Bachelors,United-States,Federal-gov & Private,Adm-clerical & Exec-managerial,<=50K
+1017,Female,34 ~ 55,White,Married-civ-spouse,Assoc-acdm,United-States,Self-emp-not-inc,Prof-specialty,>50K
+1018,Female,34,White,Divorced & Never-married,HS-grad,United-States,Local-gov,Adm-clerical & Protective-serv,<=50K
+1019,Male,28 ~ 31,White,Never-married,Bachelors,United-States,Private,Prof-specialty,<=50K
+1020,Male,29 ~ 32,White,Never-married,HS-grad,United-States,Local-gov & Private,Handlers-cleaners & Prof-specialty,<=50K
+1021,Male,40 ~ 60,White,Married-civ-spouse,Bachelors,United-States,Private,Craft-repair,>50K
+1022,Male,41 ~ 64,White,Married-civ-spouse,Assoc-voc,United-States,Private,Transport-moving,<=50K
+1023,Male,35,White,Married-civ-spouse,Masters,Mexico & United-States,Self-emp-inc,Sales,>50K
+1024,Female,33 ~ 41,White,Married-civ-spouse,Bachelors,Cuba & United-States,Private & Self-emp-not-inc,Sales,>50K
+1025,Male,37,White,Never-married & Separated,Bachelors,United-States,State-gov,Adm-clerical,<=50K
+1026,Female,28 ~ 69,White,Married-civ-spouse,HS-grad,United-States,Private,Sales,<=50K
+1027,Female,34 ~ 35,White,Divorced,HS-grad,United-States,Private,Handlers-cleaners & Sales,<=50K
+1028,Male,33 ~ 36,White,Married-civ-spouse,Some-college,United-States,Private,Craft-repair,<=50K
+1029,Male,23 ~ 41,White,Married-civ-spouse,HS-grad,United-States,Private,Adm-clerical & Transport-moving,<=50K
+1030,Female,48 ~ 58,White,Married-civ-spouse,Bachelors,United-States,Local-gov & State-gov,Prof-specialty,>50K
+1031,Male,53 ~ 60,Asian-Pac-Islander,Married-civ-spouse,Bachelors,Japan & United-States,Private,Craft-repair & Prof-specialty,<=50K
+1032,Male,29 ~ 30,White,Married-civ-spouse,Some-college,United-States,Private,Machine-op-inspct & Tech-support,<=50K
+1033,Female,45 ~ 46,Black & White,Divorced,HS-grad,United-States,Federal-gov & Private,Tech-support,<=50K
+1034,Male,29 ~ 34,White,Married-civ-spouse,Some-college,United-States,State-gov,Exec-managerial,<=50K
+1035,Male,31 ~ 36,White,Married-civ-spouse,Bachelors,United-States,Private,Tech-support,<=50K
+1036,Female,48 ~ 56,Black,Divorced & Widowed,Some-college,United-States,Private,Other-service,<=50K
+1037,Female,20 ~ 22,White,Never-married,Assoc-voc,United-States,Private,Adm-clerical,<=50K
+1038,Male,35 ~ 36,White,Married-civ-spouse,HS-grad,United-States,Private,Transport-moving,>50K
+1039,Male,24 ~ 63,Black,Divorced & Widowed,HS-grad,United-States,Federal-gov & Local-gov,Handlers-cleaners,<=50K
+1040,Male,35 ~ 41,White,Divorced & Never-married,Some-college,United-States,Self-emp-not-inc,Farming-fishing & Other-service,<=50K
+1041,Male,28 ~ 33,White,Married-civ-spouse,Bachelors,United-States,Private,Machine-op-inspct & Prof-specialty,<=50K
+1042,Female,30 ~ 41,Black,Never-married,Some-college,United-States,Private,Craft-repair & Machine-op-inspct,<=50K
+1043,Female,30 ~ 31,White,Never-married,HS-grad,Mexico & United-States,Private,Other-service,<=50K
+1044,Female,37 ~ 47,White,Never-married,Assoc-voc,United-States,Private,Adm-clerical,<=50K
+1045,Male,30 ~ 31,White,Married-civ-spouse,Some-college,Jamaica & United-States,Private,Exec-managerial,>50K
+1046,Male,44 ~ 46,White,Married-civ-spouse,Masters,United-States,Self-emp-not-inc,Exec-managerial,>50K
+1047,Male,22 ~ 35,Black,Married-civ-spouse,HS-grad,United-States,Federal-gov & State-gov,Adm-clerical & Other-service,>50K
+1048,Male,26 ~ 27,White,Married-civ-spouse,HS-grad,United-States,Private,Craft-repair,<=50K
+1049,Male,32 ~ 41,White,Married-civ-spouse,1st-4th,Mexico,Private,Craft-repair,<=50K
+1050,Female,19 ~ 20,White,Never-married,Some-college,United-States,Private,Other-service,<=50K
+1051,Male,20 ~ 24,White,Never-married,Some-college,United-States,Private,Exec-managerial & Sales,<=50K
+1052,Female,40 ~ 59,White,Never-married & Widowed,HS-grad,Germany & United-States,Federal-gov,Exec-managerial & Sales,<=50K
+1053,Male,30 ~ 40,White,Never-married,Bachelors,United-States,Private,Adm-clerical & Other-service,<=50K
+1054,Male,53 ~ 56,White,Married-civ-spouse,Some-college,Canada & United-States,Self-emp-not-inc,Sales,<=50K
+1055,Male,33,White,Married-civ-spouse,Masters,United-States,Private,Prof-specialty,>50K
+1056,Female,30 ~ 31,White,Never-married,Some-college,United-States,Federal-gov & Self-emp-inc,Exec-managerial,<=50K
+1057,Male,42 ~ 46,White,Married-civ-spouse,HS-grad,United-States,Private,Machine-op-inspct & Tech-support,<=50K
+1058,Male,52 ~ 61,White,Married-civ-spouse,HS-grad,United-States,Self-emp-inc,Exec-managerial,>50K
+1059,Male,50 ~ 61,White,Married-civ-spouse,HS-grad,Germany & United-States,Self-emp-inc,Exec-managerial,>50K
+1060,Male,17 ~ 25,White,Never-married,HS-grad,United-States,Private,Other-service,<=50K
+1061,Female,38 ~ 40,White,Divorced,Some-college,United-States,Private,Adm-clerical & Other-service,<=50K
+1062,Male,43 ~ 51,White,Married-civ-spouse,HS-grad,United-States,Private,Craft-repair,<=50K
+1063,Male,43 ~ 50,White,Married-civ-spouse,HS-grad,United-States,State-gov,Protective-serv,<=50K
+1064,Male,31 ~ 34,White,Married-civ-spouse,Some-college,Mexico,Private,Farming-fishing,<=50K
+1065,Male,33 ~ 46,White,Married-civ-spouse,HS-grad,United-States,Private,Exec-managerial,>50K
+1066,Female,28 ~ 38,White,Married-civ-spouse,Masters,United-States,State-gov,Prof-specialty,>50K
+1067,Male,20,White,Never-married,HS-grad,United-States,Private,Handlers-cleaners,<=50K
+1068,Male,44,White,Married-civ-spouse,Assoc-voc,United-States,Private,Craft-repair,<=50K
+1069,Male,44 ~ 51,Black & White,Divorced & Widowed,HS-grad,United-States,Private,Transport-moving,<=50K
+1070,Male,33 ~ 34,White,Married-civ-spouse,Bachelors,United-States,Private,Sales,>50K
+1071,Male,54,White,Married-civ-spouse,Assoc-acdm,United-States,Private,Machine-op-inspct & Tech-support,>50K
+1072,Female,47 ~ 50,White,Married-civ-spouse,Bachelors,Honduras & United-States,Private,Prof-specialty,>50K
+1073,Female,25 ~ 33,Black,Divorced & Married-spouse-absent,HS-grad,United-States,Private,Adm-clerical,<=50K
+1074,Male,65 ~ 67,White,Married-civ-spouse,Bachelors,United-States,Private,Adm-clerical,>50K
+1075,Male,53 ~ 88,White,Married-civ-spouse,Prof-school,United-States,Self-emp-not-inc,Prof-specialty,<=50K
+1076,Male,28 ~ 41,White,Divorced & Never-married,HS-grad,United-States,Private,Other-service & Transport-moving,<=50K
+1077,Female,38 ~ 51,White,Divorced & Never-married,HS-grad,United-States,Private,Adm-clerical,<=50K
+1078,Female,50 ~ 59,Black,Divorced & Widowed,11th,United-States,Local-gov & Private,Other-service,<=50K
+1079,Male,25,White,Married-civ-spouse,Masters,United-States,Private,Farming-fishing & Transport-moving,>50K
+1080,Male,20,White,Never-married,Assoc-voc,United-States,Private,Other-service,<=50K
+1081,Male,47 ~ 52,White,Married-civ-spouse,HS-grad,Cuba & United-States,Private,Other-service,<=50K
+1082,Female,20 ~ 22,White,Never-married,Assoc-voc,United-States,Private,Adm-clerical & Farming-fishing,<=50K
+1083,Male,50 ~ 65,White,Married-civ-spouse,HS-grad,United-States,State-gov,Prof-specialty,>50K
+1084,Female,37 ~ 47,White,Never-married,HS-grad,United-States,Private,Adm-clerical,<=50K
+1085,Male,24 ~ 38,Asian-Pac-Islander & White,Never-married,11th,United-States,Local-gov,Other-service,<=50K
+1086,Female,35 ~ 40,White,Divorced & Never-married,Bachelors,United-States,Private,Exec-managerial,>50K
+1087,Male,36 ~ 40,White,Married-civ-spouse,Bachelors,United-States,Private,Prof-specialty,<=50K
+1088,Male,32 ~ 67,White,Married-civ-spouse,HS-grad,United-States,Private,Adm-clerical & Protective-serv,<=50K
+1089,Male,44,White,Married-civ-spouse,HS-grad,United-States,Private,Craft-repair,<=50K
+1090,Female,47 ~ 59,Black,Never-married,Some-college,United-States,Federal-gov & Private,Exec-managerial,<=50K
+1091,Male,52 ~ 65,White,Married-civ-spouse,HS-grad,United-States,Private,Craft-repair,<=50K
+1092,Female,24 ~ 57,White,Divorced & Never-married,Bachelors,United-States,Federal-gov & State-gov,Adm-clerical,<=50K
+1093,Male,27 ~ 29,White,Never-married,Bachelors,United-States,Local-gov,Handlers-cleaners & Prof-specialty,<=50K
+1094,Male,51 ~ 56,White,Divorced & Married-spouse-absent,Assoc-voc,Iran & United-States,Private,Other-service,<=50K
+1095,Male,48,White,Married-civ-spouse,Some-college,United-States,Private,Craft-repair,>50K
+1096,Male,23 ~ 41,White,Married-civ-spouse,HS-grad,United-States,Private,Adm-clerical & Transport-moving,<=50K
+1097,Male,27 ~ 28,White,Married-civ-spouse,Bachelors,United-States,Private,Machine-op-inspct & Tech-support,<=50K
+1098,Female,18 ~ 23,White,Never-married,Some-college,United-States,Private,Other-service,<=50K
+1099,Female,42 ~ 49,Asian-Pac-Islander & Black,Divorced,Bachelors,Philippines & United-States,Federal-gov & Local-gov,Prof-specialty,<=50K
+1100,Male,26 ~ 51,White,Married-civ-spouse,Assoc-acdm,United-States,Local-gov,Prof-specialty,<=50K
+1101,Male,57 ~ 59,White,Married-civ-spouse,Masters,United-States,Private,Prof-specialty,<=50K
+1102,Female,18 ~ 20,White,Never-married,HS-grad,Dominican-Republic & United-States,Private,Machine-op-inspct,<=50K
+1103,Male,35 ~ 45,Black,Married-civ-spouse,HS-grad,United-States,Federal-gov,Adm-clerical & Farming-fishing,>50K
+1104,Male,30 ~ 49,White,Married-civ-spouse,Bachelors,United-States,Local-gov,Prof-specialty,>50K
+1105,Male,28 ~ 37,White,Divorced,Bachelors,United-States,Private & Self-emp-not-inc,Craft-repair,<=50K
+1106,Male,37 ~ 44,White,Never-married,Bachelors,United-States,Private,Other-service,>50K
+1107,Male,33 ~ 41,Black,Married-civ-spouse,Some-college,United-States,Private,Craft-repair,<=50K
+1108,Male,56 ~ 61,White,Married-civ-spouse,Masters,United-States,Self-emp-inc,Sales,>50K
+1109,Male,47 ~ 61,White,Married-civ-spouse,HS-grad,United-States,Local-gov,Protective-serv,<=50K
+1110,Male,38,White,Married-civ-spouse,Bachelors,United-States,Private,Sales,>50K
+1111,Male,35 ~ 40,White,Married-civ-spouse,HS-grad,United-States,Private,Machine-op-inspct & Prof-specialty,<=50K
+1112,Male,44,White,Married-civ-spouse,Some-college,United-States,Private & Self-emp-inc,Sales,>50K
+1113,Male,37 ~ 39,White,Separated,Some-college,United-States,Local-gov & Private,Adm-clerical & Protective-serv,<=50K
+1114,Female,31 ~ 41,White,Divorced,Some-college,United-States,Private,Craft-repair,<=50K
+1115,Male,54,White,Married-civ-spouse,Doctorate,United-States,Private,Machine-op-inspct & Prof-specialty,>50K
+1116,Male,17 ~ 20,White,Never-married,Some-college,United-States,Private,Other-service,<=50K
+1117,Male,48 ~ 51,Amer-Indian-Eskimo,Married-civ-spouse,Some-college,United-States,Private & Self-emp-not-inc,Craft-repair,>50K
+1118,Male,31 ~ 37,White,Divorced,Bachelors,United-States,Private & Self-emp-not-inc,Exec-managerial & Handlers-cleaners,<=50K
+1119,Male,37 ~ 38,White,Married-civ-spouse,Prof-school,United-States,Private,Prof-specialty,>50K
+1120,Male,36 ~ 45,White,Married-civ-spouse,HS-grad,United-States,Self-emp-not-inc,Craft-repair,>50K
+1121,Male,40 ~ 60,White,Married-civ-spouse,HS-grad,United-States,Private,Craft-repair,<=50K
+1122,Male,53 ~ 71,White,Married-civ-spouse,Some-college,United-States,Private,Craft-repair,<=50K
+1123,Female,35 ~ 55,White,Never-married & Widowed,HS-grad,United-States,Private,Adm-clerical,<=50K
+1124,Female,27 ~ 29,White,Never-married,HS-grad,United-States,Private,Adm-clerical,<=50K
+1125,Male,36 ~ 41,White,Married-civ-spouse,Bachelors,United-States,Private,Prof-specialty,>50K
+1126,Male,42 ~ 66,White,Married-civ-spouse,Some-college,United-States,Self-emp-not-inc,Farming-fishing,<=50K
+1127,Female,50 ~ 58,White,Divorced,HS-grad,England & France,Private,Adm-clerical & Other-service,<=50K
+1128,Male,48 ~ 75,White,Married-civ-spouse,Prof-school,United-States,Self-emp-not-inc,Prof-specialty,<=50K
+1129,Male,46,White,Married-civ-spouse,Bachelors,United-States,Private,Prof-specialty,>50K
+1130,Female,43 ~ 52,White,Divorced & Never-married,HS-grad,United-States,Federal-gov & Local-gov,Adm-clerical & Prof-specialty,<=50K
+1131,Female,27 ~ 29,White,Never-married,Bachelors,United-States,Private,Adm-clerical,<=50K
+1132,Male,43,White,Married-civ-spouse,HS-grad,United-States,Private,Craft-repair,<=50K
+1133,Female & Male,31 ~ 35,Black,Never-married & Separated,11th,United-States,Private & State-gov,Other-service & Protective-serv,<=50K
+1134,Female,23 ~ 28,White,Never-married,Some-college,United-States,Private,Sales,<=50K
+1135,Female,34 ~ 35,Amer-Indian-Eskimo & White,Never-married,HS-grad,United-States,Private,Sales,<=50K
+1136,Female,33 ~ 41,White,Married-civ-spouse,HS-grad,Cuba & United-States,Private & Self-emp-not-inc,Sales,<=50K
+1137,Female,21 ~ 31,White,Never-married,HS-grad,United-States,Private,Other-service,<=50K
+1138,Female,42 ~ 43,White,Divorced & Never-married,Some-college,United-States,Private,Adm-clerical,<=50K
+1139,Male,34 ~ 35,White,Never-married,Masters,United-States,Private,Prof-specialty,>50K
+1140,Female,40 ~ 55,White,Divorced & Separated,HS-grad,United-States,Private,Adm-clerical,<=50K
+1141,Female,36 ~ 38,White,Separated & Widowed,HS-grad,United-States,State-gov,Exec-managerial,<=50K
+1142,Male,33 ~ 65,White,Married-civ-spouse,HS-grad,United-States,Self-emp-not-inc,Exec-managerial,>50K
+1143,Male,24 ~ 38,Asian-Pac-Islander & White,Never-married,Some-college,United-States,Local-gov,Other-service,<=50K
+1144,Female,51 ~ 62,White,Widowed,Some-college,United-States,Private,Other-service,<=50K
+1145,Male,54,White,Married-civ-spouse,Prof-school,United-States,Self-emp-inc,Machine-op-inspct & Prof-specialty,>50K
+1146,Male,48 ~ 49,White,Divorced & Never-married,HS-grad,United-States,Private,Adm-clerical,<=50K
+1147,Female & Male,34 ~ 35,White,Married-civ-spouse,HS-grad,United-States,Private,Adm-clerical,<=50K
+1148,Female,29 ~ 32,White,Never-married,HS-grad,United-States,Private,Exec-managerial & Handlers-cleaners,<=50K
+1149,Male,51 ~ 59,White,Married-civ-spouse,Masters,England & United-States,Self-emp-inc,Exec-managerial,>50K
+1150,Male,48 ~ 50,White,Married-civ-spouse,Some-college,United-States,Self-emp-not-inc,Exec-managerial,<=50K
+1151,Female,43 ~ 52,White,Divorced & Never-married,HS-grad,United-States,Federal-gov & Local-gov,Adm-clerical & Prof-specialty,<=50K
+1152,Male,20 ~ 28,White,Never-married,Some-college,United-States,Self-emp-not-inc,Transport-moving,<=50K
+1153,Male,29 ~ 49,Asian-Pac-Islander,Married-civ-spouse,HS-grad,United-States,Private,Craft-repair,<=50K
+1154,Female,38 ~ 51,White,Divorced & Never-married,Bachelors,United-States,Private,Adm-clerical,<=50K
+1155,Male,55 ~ 57,White,Married-civ-spouse,HS-grad,United-States,Private,Sales,>50K
+1156,Male,43 ~ 47,White,Married-civ-spouse,Bachelors,United-States,Federal-gov & Local-gov,Prof-specialty,>50K
+1157,Male,37,White,Never-married & Separated,Some-college,United-States,State-gov,Adm-clerical,<=50K
+1158,Male,30,White,Married-civ-spouse,HS-grad,United-States,Private,Craft-repair,<=50K
+1159,Male,44 ~ 57,White,Married-civ-spouse,HS-grad,United-States,Private,Exec-managerial & Handlers-cleaners & Transport-moving,>50K
+1160,Female,61 ~ 73,White,Widowed,HS-grad,United-States,Private,Other-service & Prof-specialty,<=50K
+1161,Male,22,White,Never-married,Some-college,United-States,Private & Self-emp-inc,Craft-repair,<=50K
+1162,Female,31,White,Never-married & Widowed,HS-grad,Cuba & United-States,Private,Sales,<=50K
+1163,Male,38,White,Married-civ-spouse,Bachelors,United-States,Private,Prof-specialty,>50K
+1164,Male,46 ~ 50,White,Married-civ-spouse,Some-college,United-States,Self-emp-not-inc,Craft-repair,<=50K
+1165,Male,37 ~ 39,White,Married-civ-spouse,Some-college,United-States,Private,Adm-clerical,<=50K
+1166,Male,34 ~ 44,White,Divorced,Bachelors,Portugal & United-States,Local-gov,Protective-serv,<=50K
+1167,Female,47 ~ 59,Black,Never-married,Bachelors,United-States,Federal-gov & Private,Exec-managerial,<=50K
+1168,Male,27 ~ 56,White,Married-civ-spouse,Some-college,Canada & United-States,Private & Self-emp-not-inc,Other-service,<=50K
+1169,Female,28 ~ 90,White,Never-married,Assoc-acdm,United-States,Private,Other-service,<=50K
+1170,Female,23 ~ 25,Black,Never-married,HS-grad,United-States,Private,Machine-op-inspct & Tech-support,<=50K
+1171,Female,20 ~ 22,White,Never-married,Some-college,United-States,Private,Other-service,<=50K
+1172,Male,51 ~ 53,White,Married-civ-spouse,Bachelors,United-States,Local-gov & State-gov,Adm-clerical,>50K
+1173,Male,45 ~ 46,White,Married-civ-spouse,Bachelors,United-States,Private,Sales,>50K
+1174,Male,32 ~ 67,White,Married-civ-spouse,Bachelors,United-States,Private,Adm-clerical & Protective-serv,>50K
+1175,Male,46 ~ 47,White,Married-civ-spouse,HS-grad,United-States,Private,Transport-moving,<=50K
+1176,Male,42 ~ 43,White,Married-civ-spouse,HS-grad,United-States,Private,Sales,<=50K
+1177,Male,31 ~ 52,White,Never-married,HS-grad,United-States,Private,Sales,<=50K
+1178,Female,42 ~ 49,Asian-Pac-Islander & Black,Divorced,Assoc-acdm,Philippines & United-States,Federal-gov & Local-gov,Prof-specialty,>50K
+1179,Male,21 ~ 30,Black,Never-married,Some-college,United-States,Private,Farming-fishing,<=50K
+1180,Female,48 ~ 50,White,Married-civ-spouse,HS-grad,United-States,Private,Adm-clerical,>50K
+1181,Male,46 ~ 47,White,Married-civ-spouse,Some-college,United-States,Private,Transport-moving,<=50K
+1182,Male,47 ~ 48,White,Married-civ-spouse,Bachelors,United-States,Self-emp-not-inc,Sales,>50K
+1183,Male,56 ~ 57,White,Married-civ-spouse,10th,United-States & Yugoslavia,Private,Other-service,<=50K
+1184,Male,37,Black & White,Never-married,Bachelors,United-States,Private,Exec-managerial & Sales,<=50K
+1185,Male,50,White,Married-civ-spouse,HS-grad,Ecuador & United-States,Private,Craft-repair,<=50K
+1186,Female,62 ~ 63,White,Widowed,1st-4th,El-Salvador & United-States,Private & Self-emp-not-inc,Other-service,<=50K
+1187,Male,23 ~ 41,White,Married-civ-spouse,HS-grad,United-States,Private,Adm-clerical & Transport-moving,<=50K
+1188,Male,42 ~ 46,Black,Married-civ-spouse,Masters,United-States,Private,Craft-repair & Prof-specialty,<=50K
+1189,Male,32 ~ 36,White,Married-civ-spouse,HS-grad,Canada & United-States,Private,Handlers-cleaners,<=50K
+1190,Male,26 ~ 27,White,Married-civ-spouse,5th-6th,United-States,Private,Craft-repair,<=50K
+1191,Male,17 ~ 21,White,Never-married,Some-college,United-States,Private,Other-service,<=50K
+1192,Male,41,White,Married-civ-spouse,Assoc-acdm,United-States,Private & Self-emp-inc,Tech-support,<=50K
+1193,Male,37 ~ 44,Black,Never-married,Some-college,United-States,Local-gov & Private,Farming-fishing & Other-service,<=50K
+1194,Male,22 ~ 25,White,Married-civ-spouse,HS-grad,United-States,Private,Craft-repair,<=50K
+1195,Male,29 ~ 32,Black,Never-married,Some-college,United-States,Federal-gov,Armed-Forces & Other-service,<=50K
+1196,Female,21 ~ 29,Black,Never-married,HS-grad,Japan & United-States,Private,Other-service,<=50K
+1197,Female,58,White,Married-civ-spouse,Some-college,United-States,Self-emp-inc,Transport-moving,>50K
+1198,Male,36 ~ 37,White,Married-civ-spouse,Prof-school,United-States,Self-emp-inc & Self-emp-not-inc,Prof-specialty,<=50K
+1199,Male,30,White,Married-civ-spouse,Assoc-voc,United-States,Private,Exec-managerial,<=50K
+1200,Male,37 ~ 61,White,Married-civ-spouse,Bachelors,United-States,Private,Machine-op-inspct,>50K
+1201,Male,23 ~ 29,White,Never-married,Assoc-voc,United-States,Private,Machine-op-inspct,<=50K
+1202,Female,26,White,Never-married,5th-6th,Mexico & United-States,Private,Adm-clerical,<=50K
+1203,Male,43 ~ 45,White,Married-civ-spouse,HS-grad,United-States,Private & Self-emp-not-inc,Sales,<=50K
+1204,Female,42 ~ 49,White,Married-civ-spouse,HS-grad,Mexico & United-States,Private,Craft-repair & Machine-op-inspct,>50K
+1205,Male,45 ~ 57,White,Married-civ-spouse,Bachelors,United-States,Federal-gov,Exec-managerial & Sales,<=50K
+1206,Female,28 ~ 31,White,Never-married,Bachelors,United-States,Private,Prof-specialty,<=50K
+1207,Female,38 ~ 51,White,Divorced & Never-married,HS-grad,United-States,Private,Adm-clerical,<=50K
+1208,Male,32 ~ 36,White,Married-civ-spouse,Some-college,Canada & United-States,Private,Handlers-cleaners,>50K
+1209,Female,24 ~ 28,White,Never-married,HS-grad,United-States,Private,Machine-op-inspct,<=50K
+1210,Male,35,White,Married-civ-spouse,Doctorate,United-States,Private,Craft-repair & Prof-specialty,>50K
+1211,Male,40 ~ 41,White,Married-civ-spouse,Bachelors,United-States,State-gov,Prof-specialty,>50K
+1212,Male,47 ~ 48,White,Married-civ-spouse,Bachelors,United-States,Private,Craft-repair,>50K
+1213,Female,43 ~ 61,White,Never-married & Widowed,HS-grad,United-States,Local-gov,Adm-clerical,<=50K
+1214,Male,20 ~ 26,White,Never-married,Some-college,United-States,Private,Adm-clerical,<=50K
+1215,Male,24 ~ 27,White,Never-married,HS-grad,United-States,Private & Self-emp-inc,Sales,>50K
+1216,Male,54 ~ 55,White,Married-civ-spouse,Some-college,United-States,Private,Transport-moving,>50K
+1217,Male,37 ~ 39,White,Married-civ-spouse,HS-grad,United-States,Private,Adm-clerical,>50K
+1218,Female,28 ~ 52,Asian-Pac-Islander,Married-civ-spouse & Widowed,HS-grad,India,Private,Adm-clerical & Other-service,>50K
+1219,Female,24 ~ 27,Black,Never-married,HS-grad,United-States,Private,Handlers-cleaners & Sales & Tech-support,<=50K
+1220,Female,20 ~ 29,Black,Never-married,11th,United-States,Private,Adm-clerical & Other-service,<=50K
+1221,Male,23 ~ 25,White,Never-married,HS-grad,United-States,Private,Machine-op-inspct,<=50K
+1222,Female,18 ~ 20,White,Never-married,Some-college,Dominican-Republic & United-States,Private,Machine-op-inspct,<=50K
+1223,Male,23 ~ 46,Black,Never-married,HS-grad,United-States,Private,Machine-op-inspct,<=50K
+1224,Male,55 ~ 57,White,Married-civ-spouse,Prof-school,United-States,Private,Machine-op-inspct & Prof-specialty,<=50K
+1225,Male,48 ~ 51,White,Married-civ-spouse,Assoc-voc,United-States,Private,Machine-op-inspct & Prof-specialty,>50K
+1226,Female,33,White,Never-married,Some-college,United-States,Private,Prof-specialty,<=50K
+1227,Male,35 ~ 39,White,Never-married,Bachelors,United-States,Private,Prof-specialty,<=50K
+1228,Male,40,White,Married-civ-spouse,HS-grad,United-States,Private,Exec-managerial,>50K
+1229,Female,59 ~ 71,White,Divorced,Bachelors,United-States,Private,Tech-support,<=50K
+1230,Male,38 ~ 58,White,Married-civ-spouse,Some-college,United-States,State-gov,Exec-managerial,<=50K
+1231,Male,26 ~ 28,White,Never-married,Prof-school,United-States,Local-gov & State-gov,Prof-specialty,<=50K
+1232,Female,49 ~ 57,White,Married-spouse-absent & Never-married,Masters,United-States,Private,Prof-specialty,<=50K
+1233,Male,46 ~ 47,White,Divorced,Some-college,United-States,Federal-gov & Private,Adm-clerical,<=50K
+1234,Male,39 ~ 59,White,Never-married,HS-grad,United-States,State-gov,Adm-clerical,<=50K
+1235,Male,25 ~ 26,Other & White,Never-married,HS-grad,United-States,Private,Exec-managerial & Sales,<=50K
+1236,Female,35 ~ 55,White,Never-married & Widowed,Bachelors,United-States,Private,Adm-clerical,<=50K
+1237,Male,50 ~ 61,White,Married-civ-spouse,Bachelors,Germany & United-States,Self-emp-inc,Exec-managerial,>50K
+1238,Male,34 ~ 35,White,Never-married,Some-college,United-States,Private,Prof-specialty,>50K
+1239,Male,32 ~ 50,White,Married-civ-spouse,Bachelors,United-States,Self-emp-inc,Craft-repair,>50K
+1240,Female,25 ~ 42,White,Never-married & Separated,HS-grad,United-States,Private,Sales,<=50K
+1241,Male,37 ~ 39,White,Married-civ-spouse,Some-college,United-States,Private,Craft-repair,<=50K
+1242,Male,25 ~ 58,Black,Divorced & Never-married,5th-6th,United-States,Private,Machine-op-inspct,<=50K
+1243,Male,45 ~ 61,White,Married-civ-spouse,HS-grad,United-States,Self-emp-inc & Self-emp-not-inc,Farming-fishing,>50K
+1244,Male,21 ~ 40,Black,Never-married,10th,United-States,Private,Craft-repair,<=50K
+1245,Male,26 ~ 31,White,Never-married,Bachelors,United-States,Private,Tech-support,<=50K
+1246,Male,18 ~ 36,White,Never-married,HS-grad,United-States,Private,Handlers-cleaners & Sales,<=50K
+1247,Male,23 ~ 29,White,Never-married,Some-college,United-States,Private,Machine-op-inspct,<=50K
+1248,Male,33,White,Never-married,HS-grad,United-States,Private,Craft-repair,<=50K
+1249,Male,51 ~ 52,White,Married-civ-spouse,HS-grad,United-States,Private,Craft-repair,>50K
+1250,Female,20 ~ 22,White,Never-married,HS-grad,United-States,Private,Other-service,<=50K
+1251,Female,51 ~ 59,White,Divorced,Some-college,Italy & United-States,Private,Sales,<=50K
+1252,Female,30 ~ 31,White,Never-married,Assoc-voc,United-States,Federal-gov & Self-emp-inc,Exec-managerial,<=50K
+1253,Female,44 ~ 49,Asian-Pac-Islander & White,Divorced,HS-grad,United-States,Self-emp-inc,Exec-managerial,<=50K
+1254,Female,42 ~ 49,Black,Married-civ-spouse,HS-grad,United-States,Private,Adm-clerical & Machine-op-inspct,<=50K
+1255,Female,19 ~ 53,Black,Never-married & Widowed,Some-college,United-States,Federal-gov,Adm-clerical,<=50K
+1256,Male,48 ~ 52,Asian-Pac-Islander,Married-civ-spouse,HS-grad,India & Japan,Private,Exec-managerial,>50K
+1257,Male,20 ~ 21,White,Never-married,10th,United-States,Private,Handlers-cleaners,<=50K
+1258,Male,22 ~ 26,Black,Never-married,Assoc-acdm,United-States,Private,Other-service,<=50K
+1259,Female,36 ~ 43,White,Never-married,Masters,Poland & United-States,Private,Other-service,<=50K
+1260,Male,44 ~ 46,White,Married-civ-spouse,Bachelors,United-States,Self-emp-inc,Sales,<=50K
+1261,Female,43 ~ 61,White,Never-married & Widowed,Assoc-voc,United-States,Local-gov,Adm-clerical,<=50K
+1262,Female,41 ~ 59,Black,Divorced,HS-grad,United-States,Private,Adm-clerical & Sales,<=50K
+1263,Male,30 ~ 44,White,Married-civ-spouse,HS-grad,United-States,Self-emp-not-inc,Transport-moving,<=50K
+1264,Male,29 ~ 54,White,Married-civ-spouse,HS-grad,United-States,Private,Farming-fishing,<=50K
+1265,Male,59 ~ 65,White,Married-civ-spouse,Masters,United-States,Private,Sales,>50K
+1266,Female,32 ~ 33,White,Divorced,Bachelors,Canada & United-States,Private,Exec-managerial,<=50K
+1267,Male,25,White,Divorced & Separated,Some-college,United-States,Private,Adm-clerical,<=50K
+1268,Male,23,White,Never-married,Bachelors,United-States,Private,Sales,<=50K
+1269,Male,25 ~ 36,White,Never-married,Bachelors,United-States,Federal-gov & Local-gov,Prof-specialty,<=50K
+1270,Male,19 ~ 39,White,Never-married,Some-college,United-States,Private,Handlers-cleaners,<=50K
+1271,Male,37,White,Married-civ-spouse,HS-grad,United-States,Private & Self-emp-not-inc,Exec-managerial,<=50K
+1272,Male,43 ~ 45,Black & White,Never-married,Some-college,United-States,Private,Machine-op-inspct,<=50K
+1273,Male,37,Black & White,Never-married,HS-grad,United-States,Private,Exec-managerial & Sales,<=50K
+1274,Male,40 ~ 46,White,Divorced,Some-college,Iran & United-States,Self-emp-not-inc,Exec-managerial,>50K
+1275,Male,17,White,Never-married,11th,United-States,Private,Other-service,<=50K
+1276,Female,27,White,Never-married,Bachelors,United-States,Private,Prof-specialty & Tech-support,<=50K
+1277,Female,51 ~ 59,White,Divorced,HS-grad,Italy & United-States,Private,Sales,<=50K
+1278,Female,19 ~ 53,Black,Never-married & Widowed,HS-grad,United-States,Federal-gov,Adm-clerical,<=50K
+1279,Male,43 ~ 45,Black & White,Never-married,10th,United-States,Private,Machine-op-inspct,<=50K
+1280,Male,34 ~ 42,White,Never-married,10th,United-States,Private,Transport-moving,>50K
+1281,Male,36 ~ 54,Black,Married-civ-spouse,HS-grad,United-States,Private,Other-service & Transport-moving,<=50K
+1282,Male,54 ~ 56,White,Married-civ-spouse,Masters,United-States,Self-emp-not-inc,Sales,<=50K
+1283,Male,51 ~ 53,White,Married-civ-spouse,10th,United-States,Private,Handlers-cleaners,<=50K
+1284,Male,44 ~ 57,White,Married-civ-spouse,HS-grad,United-States,Private,Exec-managerial & Handlers-cleaners & Transport-moving,>50K
+1285,Female,40,White,Never-married,HS-grad,United-States,Private & State-gov,Adm-clerical,<=50K
+1286,Male,48 ~ 55,White,Married-civ-spouse,Assoc-acdm,United-States,Private,Tech-support,<=50K
+1287,Female,50 ~ 67,White,Divorced,HS-grad,United-States,Private,Adm-clerical & Other-service,<=50K
+1288,Male,31,White,Married-civ-spouse,HS-grad,United-States,Private,Craft-repair,<=50K
+1289,Male,23 ~ 24,White,Married-civ-spouse,HS-grad,United-States,Private,Other-service,>50K
+1290,Male,30 ~ 34,White,Divorced,11th,United-States,Private,Craft-repair & Sales,<=50K
+1291,Female & Male,39 ~ 42,White,Married-civ-spouse,Assoc-acdm,United-States,Local-gov,Craft-repair,>50K
+1292,Male,28 ~ 41,White,Divorced & Never-married,HS-grad,United-States,Private,Other-service & Transport-moving,<=50K
+1293,Male,23 ~ 41,White,Married-civ-spouse,HS-grad,United-States,Private,Adm-clerical & Transport-moving,<=50K
+1294,Female,48 ~ 63,White,Divorced & Widowed,HS-grad,United-States,Private,Other-service,<=50K
+1295,Male,37 ~ 43,Asian-Pac-Islander,Married-civ-spouse,HS-grad,Thailand,Self-emp-inc,Exec-managerial & Other-service,<=50K
+1296,Male,38 ~ 39,White,Married-civ-spouse,Bachelors,United-States,Private,Prof-specialty,>50K
+1297,Male,53 ~ 56,White,Married-civ-spouse,Some-college,United-States,Private,Exec-managerial,>50K
+1298,Male,52 ~ 73,White,Married-civ-spouse,10th,United-States,Self-emp-not-inc,Exec-managerial,<=50K
+1299,Male,28 ~ 40,Asian-Pac-Islander & White,Married-civ-spouse,Some-college,United-States,State-gov,Adm-clerical,<=50K
+1300,Male,32 ~ 47,White,Never-married,HS-grad,United-States,Private,Other-service,<=50K
+1301,Male,31 ~ 37,Black,Married-civ-spouse,Bachelors,United-States,Private,Exec-managerial & Sales,>50K
+1302,Female,31,White,Married-civ-spouse,Bachelors,United-States,Private,Prof-specialty,>50K
+1303,Female,47 ~ 49,White,Never-married,Some-college,United-States,Private,Adm-clerical,<=50K
+1304,Male,40 ~ 43,Black,Married-civ-spouse,Assoc-voc,United-States,Private,Handlers-cleaners,<=50K
+1305,Female,40 ~ 41,White,Divorced & Never-married,Assoc-acdm,United-States,Private,Adm-clerical,<=50K
+1306,Male,28 ~ 41,White,Divorced & Never-married,11th,United-States,Private,Other-service & Transport-moving,<=50K
+1307,Male,41 ~ 53,Black,Married-civ-spouse,HS-grad,United-States,Federal-gov & Private,Adm-clerical & Exec-managerial,<=50K
+1308,Male,40 ~ 46,Amer-Indian-Eskimo,Divorced,11th,Germany & United-States,Private,Craft-repair & Machine-op-inspct,<=50K
+1309,Male,45 ~ 61,White,Married-civ-spouse,Bachelors,United-States,Self-emp-inc & Self-emp-not-inc,Farming-fishing,>50K
+1310,Female & Male,39 ~ 54,Black,Married-civ-spouse,9th,United-States,Private,Adm-clerical & Other-service,<=50K
+1311,Male,18 ~ 19,White,Never-married,HS-grad,United-States,Private,Machine-op-inspct,<=50K
+1312,Male,44 ~ 57,White,Married-civ-spouse,HS-grad,United-States,Private,Exec-managerial & Handlers-cleaners & Transport-moving,>50K
+1313,Female,49 ~ 50,White,Married-civ-spouse,Assoc-voc,Peru & United-States,Private,Machine-op-inspct,<=50K
+1314,Female,57 ~ 59,White,Divorced,HS-grad,United-States,Private,Exec-managerial,<=50K
+1315,Male,32 ~ 34,White,Divorced,Assoc-voc,United-States,Private,Handlers-cleaners & Sales,>50K
+1316,Female & Male,31 ~ 35,Black,Never-married & Separated,Some-college,United-States,Private & State-gov,Other-service & Protective-serv,<=50K
+1317,Female,58,White,Married-civ-spouse,10th,United-States,Self-emp-inc,Transport-moving,<=50K
+1318,Male,27 ~ 28,White,Never-married,Bachelors,Mexico,Private,Other-service,<=50K
+1319,Female,36 ~ 46,White,Married-civ-spouse,Assoc-acdm,United-States,Federal-gov,Adm-clerical,>50K
+1320,Female,40 ~ 41,White,Divorced & Married-spouse-absent,Masters,United-States,Self-emp-not-inc,Prof-specialty,<=50K
+1321,Male,47 ~ 49,White,Married-civ-spouse,HS-grad,United-States,Private,Sales,>50K
+1322,Male,32 ~ 50,White,Married-civ-spouse,HS-grad,United-States,Self-emp-inc,Craft-repair,<=50K
+1323,Male,33 ~ 36,White,Married-civ-spouse,HS-grad,United-States,Private,Exec-managerial,>50K
+1324,Male,38,White,Divorced,Assoc-voc,Iran & United-States,Private,Craft-repair,<=50K
+1325,Male,38 ~ 56,White,Married-civ-spouse,HS-grad,United-States,Self-emp-not-inc,Other-service,>50K
+1326,Male,48 ~ 50,White,Married-civ-spouse,Assoc-voc,United-States,Private,Transport-moving,<=50K
+1327,Male,43 ~ 45,White,Married-civ-spouse,Some-college,United-States,Private & Self-emp-not-inc,Sales,<=50K
+1328,Male,44 ~ 46,White,Married-civ-spouse,HS-grad,United-States,Self-emp-not-inc,Exec-managerial,<=50K
+1329,Male,50 ~ 51,White,Married-civ-spouse,Some-college,United-States,Private,Exec-managerial,>50K
+1330,Male,44 ~ 48,White,Married-civ-spouse,Some-college,United-States,Self-emp-inc,Exec-managerial,>50K
+1331,Male,25 ~ 43,White,Divorced,HS-grad,United-States,Private,Craft-repair,<=50K
+1332,Male,57 ~ 60,Black & White,Widowed,11th,United-States,Private,Transport-moving,<=50K
+1333,Male,49,White,Married-civ-spouse,Masters,United-States,Self-emp-inc,Exec-managerial,>50K
+1334,Male,44 ~ 46,Black & White,Married-civ-spouse,HS-grad,United-States,Private,Craft-repair,>50K
+1335,Female,51 ~ 56,Black,Widowed,HS-grad,United-States,Private,Adm-clerical & Other-service,<=50K
+1336,Male,25 ~ 28,White,Divorced,HS-grad,United-States,Private,Craft-repair & Prof-specialty,<=50K
+1337,Male,20 ~ 22,White,Never-married,Some-college,United-States,Private,Transport-moving,<=50K
+1338,Male,41 ~ 45,White,Married-civ-spouse,Prof-school,United-States,Self-emp-inc,Machine-op-inspct & Prof-specialty,>50K
+1339,Male,44 ~ 48,White,Married-civ-spouse,HS-grad,United-States,Self-emp-inc,Exec-managerial,>50K
+1340,Male,23 ~ 46,Black,Never-married,10th,United-States,Private,Machine-op-inspct,<=50K
+1341,Male,30,White,Never-married,Some-college,United-States,Private,Craft-repair,>50K
+1342,Male,38 ~ 39,White,Married-civ-spouse,HS-grad,United-States,Private,Transport-moving,>50K
+1343,Male,40 ~ 46,Amer-Indian-Eskimo,Divorced,10th,Germany & United-States,Private,Craft-repair & Machine-op-inspct,<=50K
+1344,Male,57 ~ 70,Black,Married-civ-spouse,HS-grad,United-States,Federal-gov,Adm-clerical & Prof-specialty,<=50K
+1345,Male,35,White,Married-civ-spouse,Some-college,United-States,Private,Craft-repair & Prof-specialty,<=50K
+1346,Female,45 ~ 49,White,Divorced & Widowed,Masters,United-States,Private,Exec-managerial,<=50K
+1347,Male,19 ~ 24,White,Never-married,Assoc-voc,United-States,Private,Protective-serv,<=50K
+1348,Male,40,White,Married-civ-spouse,Assoc-acdm,United-States,Private,Prof-specialty & Tech-support,>50K
+1349,Male,60 ~ 61,White,Married-civ-spouse,Prof-school,United-States,Private,Transport-moving,>50K
+1350,Male,25 ~ 31,Asian-Pac-Islander,Married-spouse-absent & Never-married,Bachelors,China & United-States,Private,Prof-specialty,<=50K
+1351,Female,22 ~ 28,White,Never-married,Bachelors,United-States,Local-gov & State-gov,Prof-specialty,<=50K
+1352,Male,29 ~ 69,White,Married-civ-spouse,Masters,United-States,State-gov,Prof-specialty,<=50K
+1353,Female,22,White,Never-married,Some-college,United-States,Private,Handlers-cleaners,<=50K
+1354,Male,47 ~ 52,White,Married-civ-spouse,HS-grad,United-States,Private,Adm-clerical,<=50K
+1355,Female,38 ~ 40,White,Divorced,HS-grad,United-States,Private,Adm-clerical & Other-service,<=50K
+1356,Female,26,White,Never-married,Assoc-voc,Mexico & United-States,Private,Adm-clerical,<=50K
+1357,Female,17 ~ 55,Asian-Pac-Islander,Divorced & Never-married,11th,United-States,Private,Adm-clerical,<=50K
+1358,Male,33,White,Never-married,Some-college,United-States,Private & Self-emp-not-inc,Other-service,<=50K
+1359,Male,43 ~ 50,White,Married-spouse-absent,HS-grad,United-States,Private & Self-emp-not-inc,Craft-repair,<=50K
+1360,Male,58 ~ 59,White,Married-civ-spouse,Assoc-voc,United-States,Private,Craft-repair,>50K
+1361,Male,52 ~ 53,White,Married-civ-spouse,HS-grad,United-States,Self-emp-inc,Sales,>50K
+1362,Male,26 ~ 27,White,Never-married,HS-grad,United-States,Private,Craft-repair,<=50K
+1363,Male,43 ~ 44,Black,Married-civ-spouse,Bachelors,United-States,Local-gov,Exec-managerial & Prof-specialty,>50K
+1364,Male,31 ~ 34,White,Married-civ-spouse,10th,Mexico,Private,Farming-fishing,<=50K
+1365,Male,30 ~ 40,White,Never-married,HS-grad,United-States,Private,Adm-clerical & Other-service,<=50K
+1366,Female,25 ~ 27,White,Never-married,HS-grad,United-States,Private,Other-service,<=50K
+1367,Female,24 ~ 57,White,Divorced & Never-married,HS-grad,United-States,Federal-gov & State-gov,Adm-clerical,<=50K
+1368,Male,37 ~ 39,White,Divorced,Masters,United-States,Private,Exec-managerial,>50K
+1369,Male,32,White,Married-civ-spouse,Some-college,United-States,Private,Sales,<=50K
+1370,Female,26 ~ 30,White,Divorced,HS-grad,United-States,Private,Exec-managerial,<=50K
+1371,Male,31 ~ 45,White,Married-civ-spouse,HS-grad,United-States,Private,Adm-clerical,>50K
+1372,Male,51 ~ 53,White,Married-civ-spouse,HS-grad,United-States,Local-gov & State-gov,Adm-clerical,>50K
+1373,Male,22 ~ 27,Amer-Indian-Eskimo & White,Never-married,HS-grad,United-States,Private,Handlers-cleaners,<=50K
+1374,Male,28 ~ 32,White,Married-civ-spouse,11th,United-States,Self-emp-inc,Craft-repair,>50K
+1375,Male,32 ~ 38,White,Divorced,11th,United-States,Private,Handlers-cleaners & Sales,>50K
+1376,Female,34 ~ 35,White,Divorced,Bachelors,United-States,Private,Handlers-cleaners & Sales,<=50K
+1377,Male,36 ~ 52,White,Married-civ-spouse,Some-college,United-States,Self-emp-not-inc,Exec-managerial,>50K
+1378,Male,18 ~ 19,White,Never-married,Some-college,United-States,Private,Adm-clerical & Other-service,<=50K
+1379,Male,28 ~ 37,White,Married-civ-spouse,Bachelors,United-States,Self-emp-inc,Exec-managerial,>50K
+1380,Male,29 ~ 49,White,Divorced,Some-college,United-States,Private,Craft-repair & Machine-op-inspct,<=50K
+1381,Male,17 ~ 20,White,Never-married,Some-college,United-States,Private,Other-service,<=50K
+1382,Male,64 ~ 67,Asian-Pac-Islander & White,Married-civ-spouse,Bachelors,United-States,Self-emp-inc,Exec-managerial,>50K
+1383,Male,32,White,Married-civ-spouse,Assoc-acdm,United-States,Private,Craft-repair,<=50K
+1384,Male,38 ~ 58,White,Married-civ-spouse,HS-grad,United-States,State-gov,Exec-managerial,<=50K
+1385,Male,38 ~ 42,White,Married-civ-spouse,HS-grad,United-States,Private,Sales,<=50K
+1386,Female,20 ~ 29,Black,Never-married,Some-college,United-States,Private,Adm-clerical & Other-service,<=50K
+1387,Male,34 ~ 42,Black,Married-civ-spouse,Some-college,United-States,Private & State-gov,Adm-clerical,<=50K
+1388,Male,24 ~ 25,Black,Married-spouse-absent & Never-married,Some-college,United-States,Private,Prof-specialty,<=50K
+1389,Male,30 ~ 34,White,Married-civ-spouse,Assoc-voc,United-States,Self-emp-inc & Self-emp-not-inc,Prof-specialty,>50K
+1390,Male,36 ~ 37,White,Married-civ-spouse,Bachelors,United-States,Self-emp-inc & Self-emp-not-inc,Prof-specialty,>50K
+1391,Male,61 ~ 66,White,Married-civ-spouse,Assoc-voc,United-States,Self-emp-not-inc,Prof-specialty,<=50K
+1392,Male,51 ~ 59,White,Married-civ-spouse,Bachelors,England & United-States,Self-emp-inc,Exec-managerial,>50K
+1393,Male,44 ~ 50,Asian-Pac-Islander,Divorced,Bachelors,China & Philippines,Private,Other-service,<=50K
+1394,Male,31 ~ 46,White,Married-civ-spouse,HS-grad,United-States,Private,Adm-clerical,>50K
+1395,Female,59 ~ 71,White,Married-civ-spouse,Bachelors,United-States,Private & Self-emp-inc,Adm-clerical,<=50K
+1396,Male,25 ~ 26,Other & White,Never-married,Bachelors,United-States,Private,Exec-managerial & Sales,<=50K
+1397,Male,17 ~ 34,Black,Never-married,9th,United-States,Local-gov,Farming-fishing & Other-service,<=50K
+1398,Male,47 ~ 61,White,Married-civ-spouse,Bachelors,United-States,Local-gov,Protective-serv,<=50K
+1399,Female,34 ~ 47,White,Divorced,9th,United-States,State-gov,Other-service & Transport-moving,<=50K
+1400,Female,26 ~ 30,White,Divorced,Some-college,United-States,Private,Exec-managerial,<=50K
+1401,Female,20 ~ 22,White,Never-married,Some-college,United-States,Private,Adm-clerical & Farming-fishing,<=50K
+1402,Male,26 ~ 27,White,Never-married,Bachelors,United-States,Local-gov,Prof-specialty,<=50K
+1403,Male,20 ~ 34,Black,Never-married,Some-college,United-States,Private,Handlers-cleaners,<=50K
+1404,Male,33 ~ 44,White,Divorced & Never-married,HS-grad,United-States,Private,Farming-fishing & Other-service,<=50K
+1405,Male,48 ~ 51,White,Married-civ-spouse,HS-grad,United-States,Private,Machine-op-inspct & Prof-specialty,<=50K
+1406,Male,51 ~ 52,White,Married-civ-spouse,Bachelors,United-States,Private,Exec-managerial,>50K
+1407,Female,35 ~ 37,White,Divorced & Never-married,HS-grad,United-States,Private,Exec-managerial,<=50K
+1408,Male,44 ~ 47,Black & White,Married-civ-spouse,HS-grad,United-States,Private,Craft-repair,<=50K
+1409,Male,35 ~ 40,White,Married-civ-spouse,10th,United-States,Private,Machine-op-inspct & Prof-specialty,>50K
+1410,Female,48,White,Divorced,Masters,England & United-States,Private,Exec-managerial,>50K
+1411,Male,45 ~ 49,Black,Married-civ-spouse,10th,United-States,Private,Other-service & Transport-moving,>50K
+1412,Female,39 ~ 50,White,Divorced,Some-college,United-States,Private,Other-service,<=50K
+1413,Female,30 ~ 31,White,Never-married,Assoc-acdm,United-States,Private,Prof-specialty,<=50K
+1414,Male,34,White,Married-civ-spouse,Some-college,United-States,Private,Exec-managerial,<=50K
+1415,Male,41 ~ 43,White,Married-civ-spouse,HS-grad,United-States,Private,Machine-op-inspct,<=50K
+1416,Female,22,White,Married-civ-spouse,10th,Mexico & United-States,Private,Machine-op-inspct,<=50K
+1417,Male,35,Black,Separated,HS-grad,United-States,Private,Other-service & Transport-moving,<=50K
+1418,Female,26,White,Divorced,HS-grad,United-States,Private & State-gov,Adm-clerical,<=50K
+1419,Male,60 ~ 62,White,Married-civ-spouse,Prof-school,United-States,Private,Prof-specialty,<=50K
+1420,Male,37 ~ 39,White,Separated,HS-grad,United-States,Local-gov & Private,Adm-clerical & Protective-serv,<=50K
+1421,Male,49 ~ 59,White,Married-civ-spouse,Some-college,United-States,Local-gov,Craft-repair,<=50K
+1422,Male,27 ~ 28,White,Married-civ-spouse,Bachelors,United-States,Private,Craft-repair,<=50K
+1423,Male,17 ~ 20,White,Never-married,10th,United-States,Private,Sales,<=50K
+1424,Male,37 ~ 38,White,Married-civ-spouse,Bachelors,United-States,Federal-gov & Private,Adm-clerical,<=50K
+1425,Male,41,White,Married-civ-spouse,Some-college,United-States,Private,Craft-repair,>50K
+1426,Female,27,White,Never-married,10th,United-States,Private,Machine-op-inspct,<=50K
+1427,Female,23,White,Never-married,HS-grad,United-States,Private,Adm-clerical,<=50K
+1428,Male,17 ~ 19,White,Never-married,10th,United-States,Private,Handlers-cleaners,<=50K
+1429,Female,51 ~ 56,White,Divorced,7th-8th,United-States,Private,Machine-op-inspct,<=50K
+1430,Female,23 ~ 24,White,Never-married,Some-college,United-States,Private,Adm-clerical,<=50K
+1431,Male,44 ~ 51,Black & White,Divorced & Widowed,12th,United-States,Private,Transport-moving,<=50K
+1432,Male,20 ~ 26,White,Never-married,Bachelors,United-States,Private,Adm-clerical,<=50K
+1433,Male,25,White,Never-married,HS-grad,United-States,Private,Adm-clerical & Transport-moving,<=50K
+1434,Female,21 ~ 29,Black,Never-married,Some-college,Japan & United-States,Private,Other-service,<=50K
+1435,Male,18 ~ 36,White,Never-married,12th,United-States,Private,Handlers-cleaners & Sales,<=50K
+1436,Male,45,White,Married-civ-spouse,Some-college,United-States,Private,Craft-repair,<=50K
+1437,Male,32 ~ 51,White,Married-civ-spouse,7th-8th,United-States,Private,Protective-serv,<=50K
+1438,Female,41 ~ 42,Black,Divorced & Separated,HS-grad,United-States,Federal-gov & Local-gov,Other-service,<=50K
+1439,Female,43 ~ 47,Black,Never-married,Some-college,Outlying-US(Guam-USVI-etc) & United-States,Private,Other-service,<=50K
+1440,Male,29 ~ 54,White,Married-civ-spouse,Some-college,United-States,Private,Farming-fishing,<=50K
+1441,Male,33 ~ 90,Black,Never-married,11th,United-States,Private,Other-service,<=50K
+1442,Male,43 ~ 48,White,Married-civ-spouse,Bachelors,United-States,Local-gov,Craft-repair & Prof-specialty,<=50K
+1443,Male,44 ~ 51,White,Married-civ-spouse,Assoc-acdm,United-States,Private,Craft-repair,>50K
+1444,Male,23 ~ 24,White,Never-married,Some-college,El-Salvador & United-States,Private,Other-service,<=50K
+1445,Male,17 ~ 19,White,Never-married,Some-college,United-States,Private,Handlers-cleaners,<=50K
+1446,Male,47 ~ 52,White,Married-civ-spouse,Assoc-voc,United-States,Private,Adm-clerical,<=50K
+1447,Male,38 ~ 44,White,Divorced & Never-married,HS-grad,United-States,Self-emp-not-inc,Farming-fishing,<=50K
+1448,Male,23 ~ 24,White,Divorced & Never-married,Some-college,United-States,Local-gov & State-gov,Tech-support,<=50K
+1449,Male,29 ~ 32,White,Never-married,Bachelors,United-States,Local-gov & Private,Handlers-cleaners & Prof-specialty,<=50K
+1450,Male,20 ~ 26,White,Married-civ-spouse,HS-grad,United-States,Private,Sales,>50K
+1451,Male,27 ~ 29,White,Married-civ-spouse,Bachelors,United-States,Private,Sales,<=50K
+1452,Male,39 ~ 43,White,Divorced & Never-married,HS-grad,United-States,Private,Adm-clerical,>50K
+1453,Male,48 ~ 50,White,Married-civ-spouse,HS-grad,United-States,Self-emp-not-inc,Farming-fishing,<=50K
+1454,Male,40 ~ 60,White,Married-civ-spouse,Some-college,United-States,Private,Craft-repair,>50K
+1455,Male,47 ~ 51,White,Divorced,Some-college,Scotland & United-States,Private,Exec-managerial,<=50K
+1456,Male,28 ~ 37,White,Divorced,HS-grad,United-States,Private & Self-emp-not-inc,Craft-repair,<=50K
+1457,Female,22 ~ 25,White,Never-married,HS-grad,United-States,Private,Exec-managerial,<=50K
+1458,Female,23 ~ 24,White,Never-married,Bachelors,United-States,Private,Adm-clerical,<=50K
+1459,Male,62 ~ 65,White,Married-civ-spouse,Some-college,Cuba & United-States,Private,Protective-serv,<=50K
+1460,Male,26 ~ 51,White,Married-civ-spouse,Bachelors,United-States,Local-gov,Prof-specialty,<=50K
+1461,Male,38 ~ 56,White,Married-civ-spouse,Bachelors,United-States,Self-emp-not-inc,Other-service,<=50K
+1462,Male,33 ~ 43,White,Never-married,HS-grad,United-States,Private,Prof-specialty,>50K
+1463,Female,33 ~ 36,White,Married-civ-spouse,HS-grad,United-States,Local-gov,Adm-clerical & Transport-moving,<=50K
+1464,Female,36 ~ 37,Black,Never-married,Bachelors,United-States,Private,Sales,<=50K
+1465,Male,19 ~ 20,White,Never-married,11th,United-States,Private,Machine-op-inspct,<=50K
+1466,Male,24,White,Never-married,Bachelors,United-States,Private & Self-emp-not-inc,Sales,<=50K
+1467,Male,30,White,Married-civ-spouse,11th,United-States,Private,Craft-repair,<=50K
+1468,Female,43 ~ 57,White,Divorced,HS-grad,United-States,Self-emp-not-inc & State-gov,Exec-managerial,<=50K
+1469,Female,22 ~ 28,White,Never-married,Some-college,United-States,Local-gov & State-gov,Prof-specialty,<=50K
+1470,Male,40 ~ 57,Asian-Pac-Islander & Black,Married-civ-spouse,HS-grad,United-States,Private,Machine-op-inspct,>50K
+1471,Male,30 ~ 46,White,Married-civ-spouse,HS-grad,United-States,State-gov,Tech-support,<=50K
+1472,Male,65 ~ 67,White,Married-civ-spouse,HS-grad,United-States,Private,Adm-clerical,<=50K
+1473,Male,29 ~ 47,White,Separated,HS-grad,United-States,Private,Craft-repair,<=50K
+1474,Male,38 ~ 39,White,Married-civ-spouse,10th,United-States,Private,Craft-repair,<=50K
+1475,Male,44 ~ 50,Asian-Pac-Islander,Divorced,Some-college,China & Philippines,Private,Other-service,<=50K
+1476,Female,47 ~ 58,White,Divorced,12th,United-States,Self-emp-not-inc,Sales,<=50K
+1477,Female,30 ~ 36,White,Divorced & Married-civ-spouse,Assoc-acdm,United-States,Private,Prof-specialty,>50K
+1478,Male,44 ~ 45,White,Married-civ-spouse,Masters,England & Italy,Private,Prof-specialty,>50K
+1479,Male,54,White,Married-civ-spouse,HS-grad,United-States,Private,Machine-op-inspct & Prof-specialty,>50K
+1480,Male,20 ~ 26,White,Never-married,Bachelors,United-States,Private,Adm-clerical,<=50K
+1481,Male,60 ~ 62,White,Married-civ-spouse,HS-grad,United-States,Private,Prof-specialty,>50K
+1482,Male,46 ~ 47,White,Married-civ-spouse,Prof-school,United-States,Private,Prof-specialty,>50K
+1483,Female,26 ~ 36,White,Married-civ-spouse,Some-college,United-States,Private & Self-emp-inc,Exec-managerial,<=50K
+1484,Male,31 ~ 32,White,Never-married,11th,United-States,Private,Craft-repair,<=50K
+1485,Male,38 ~ 46,White,Married-civ-spouse,HS-grad,United-States,Local-gov,Transport-moving,<=50K
+1486,Male,47 ~ 48,White,Married-civ-spouse,Some-college,United-States,Self-emp-not-inc,Sales,>50K
+1487,Male,44,White,Married-civ-spouse,HS-grad,United-States,Private & Self-emp-not-inc,Exec-managerial,>50K
+1488,Female,29 ~ 37,Asian-Pac-Islander,Never-married,HS-grad,Philippines,Private & State-gov,Adm-clerical & Other-service,<=50K
+1489,Male,44,White,Married-civ-spouse,Some-college,United-States,Private,Exec-managerial,<=50K
+1490,Female,17 ~ 31,Other & White,Never-married,HS-grad,United-States,Private,Other-service,<=50K
+1491,Male,61 ~ 66,White,Married-civ-spouse,Prof-school,United-States,Self-emp-not-inc,Prof-specialty,>50K
+1492,Male,44 ~ 51,White,Married-civ-spouse,HS-grad,United-States,Private,Craft-repair,<=50K
+1493,Female,22 ~ 52,White,Married-civ-spouse,Bachelors,Germany & United-States,Private,Sales,>50K
+1494,Female,41 ~ 45,White,Married-civ-spouse,HS-grad,United-States,Private,Machine-op-inspct & Prof-specialty,<=50K
+1495,Male,39 ~ 54,White,Married-civ-spouse,11th,Mexico,Private,Other-service,<=50K
+1496,Female,47 ~ 67,White,Divorced,HS-grad,Mexico & United-States,Local-gov,Adm-clerical & Other-service,<=50K
+1497,Male,28 ~ 40,Asian-Pac-Islander & White,Married-civ-spouse,Assoc-acdm,United-States,State-gov,Adm-clerical,>50K
+1498,Male,27 ~ 33,White,Never-married,5th-6th,Mexico & United-States,Private,Farming-fishing,<=50K
+1499,Male,37 ~ 40,White,Married-civ-spouse,1st-4th,Mexico,Private,Machine-op-inspct,<=50K
+1500,Male,57 ~ 61,White,Married-civ-spouse,Some-college,United-States,Private,Exec-managerial,>50K
+1501,Female,27 ~ 31,Amer-Indian-Eskimo & White,Divorced,10th,United-States,Private,Other-service,<=50K
+1502,Female,24 ~ 28,White,Never-married,HS-grad,United-States,Private,Sales,<=50K
+1503,Male,30 ~ 34,White,Married-civ-spouse,Bachelors,United-States,Self-emp-inc & Self-emp-not-inc,Prof-specialty,>50K
+1504,Male,54,White,Married-civ-spouse,HS-grad,United-States,Private,Machine-op-inspct & Tech-support,>50K
+1505,Female,45 ~ 52,Black,Divorced & Widowed,HS-grad,United-States,Private,Other-service,<=50K
+1506,Male,41 ~ 42,White,Married-civ-spouse,Bachelors,United-States,Private,Prof-specialty,>50K
+1507,Male,46 ~ 48,White,Married-civ-spouse,Masters,United-States,Private,Prof-specialty,>50K
+1508,Male,50 ~ 65,White,Married-civ-spouse,Masters,United-States,State-gov,Prof-specialty,>50K
+1509,Female,34 ~ 55,White,Married-civ-spouse,Prof-school,United-States,Self-emp-not-inc,Prof-specialty,<=50K
+1510,Female,59 ~ 71,White,Married-civ-spouse,HS-grad,United-States,Private & Self-emp-inc,Adm-clerical,>50K
+1511,Male,33 ~ 35,Black,Married-civ-spouse,Some-college,United-States,Private,Machine-op-inspct,<=50K
+1512,Male,30,White,Married-civ-spouse,HS-grad,United-States,Private,Sales,<=50K
+1513,Male,35 ~ 37,White,Married-civ-spouse,Bachelors,United-States,Private,Exec-managerial,>50K
+1514,Female,41 ~ 59,Black,Divorced,10th,United-States,Private,Adm-clerical & Sales,<=50K
+1515,Male,18 ~ 19,White,Never-married,Some-college,United-States,Private,Handlers-cleaners,<=50K
+1516,Male,36 ~ 45,White,Married-civ-spouse,9th,United-States,Self-emp-not-inc,Craft-repair,<=50K
+1517,Male,26,White,Never-married,HS-grad,United-States,Private & Self-emp-not-inc,Sales,<=50K
+1518,Male,34,White,Married-civ-spouse,HS-grad,United-States,Local-gov,Protective-serv,<=50K
+1519,Male,33 ~ 41,Black,Married-civ-spouse,HS-grad,United-States,Private,Craft-repair,>50K
+1520,Male,44 ~ 45,White,Married-civ-spouse,Bachelors,England & Italy,Private,Prof-specialty,>50K
+1521,Male,47 ~ 48,White,Married-civ-spouse,HS-grad,United-States,Private,Craft-repair,<=50K
+1522,Male,17 ~ 18,White,Never-married,Some-college,United-States,Private,Sales,<=50K
+1523,Male,54 ~ 55,White,Married-civ-spouse,10th,United-States,Self-emp-not-inc,Craft-repair,<=50K
+1524,Male,49 ~ 59,White,Married-civ-spouse,HS-grad,United-States,Local-gov,Craft-repair,<=50K
+1525,Male,44,White,Married-civ-spouse,Bachelors,United-States,Private & Self-emp-not-inc,Exec-managerial,>50K
+1526,Male,33 ~ 43,White,Never-married,Bachelors,United-States,Private,Prof-specialty,<=50K
+1527,Male,62 ~ 65,White,Married-civ-spouse,7th-8th,Cuba & United-States,Private,Protective-serv,<=50K
+1528,Male,44 ~ 53,Black,Married-civ-spouse,HS-grad,United-States,Private,Handlers-cleaners,<=50K
+1529,Male,50,White,Married-civ-spouse,Some-college,United-States,Self-emp-inc,Sales,>50K
+1530,Male,35 ~ 44,White,Never-married,11th,United-States,Private & Self-emp-not-inc,Sales,<=50K
+1531,Male,48 ~ 52,White,Married-civ-spouse,HS-grad,United-States,Private,Adm-clerical,<=50K
+1532,Male,46 ~ 48,White,Married-civ-spouse,Prof-school,United-States,Private,Prof-specialty,>50K
+1533,Male,44,White,Married-civ-spouse,Assoc-acdm,United-States,Private & Self-emp-inc,Sales,>50K
+1534,Male,41 ~ 43,White,Never-married,Some-college,Dominican-Republic & United-States,Private,Exec-managerial,<=50K
+1535,Male,49 ~ 51,White,Married-civ-spouse,7th-8th,United-States,Private,Craft-repair,<=50K
+1536,Male,20 ~ 26,White,Never-married,Some-college,United-States,Private,Sales,<=50K
+1537,Female,47,White,Married-civ-spouse,Assoc-acdm,Italy,Private & Self-emp-not-inc,Adm-clerical & Other-service,>50K
+1538,Male,43,White,Divorced,Masters,United-States,Private,Exec-managerial,<=50K
+1539,Male,21 ~ 24,White,Never-married,Some-college,United-States,Private,Craft-repair,<=50K
+1540,Male,27 ~ 46,White,Married-civ-spouse,Some-college,United-States,Federal-gov & State-gov,Craft-repair & Prof-specialty,<=50K
+1541,Male,23 ~ 41,White,Married-civ-spouse,HS-grad,United-States,Private,Adm-clerical & Transport-moving,<=50K
+1542,Female,36 ~ 37,White,Divorced,HS-grad,Mexico & United-States,Private,Other-service,<=50K
+1543,Male,24 ~ 26,White,Married-civ-spouse,HS-grad,United-States,Private,Machine-op-inspct,<=50K
+1544,Male,42 ~ 43,White,Married-civ-spouse,Bachelors,United-States,Private,Exec-managerial,>50K
+1545,Female,49 ~ 50,White,Married-civ-spouse,HS-grad,Peru & United-States,Private,Machine-op-inspct,<=50K
+1546,Male,20 ~ 28,White,Never-married,HS-grad,United-States,Self-emp-not-inc,Transport-moving,<=50K
+1547,Male,37 ~ 39,White,Married-civ-spouse,HS-grad,United-States,Private,Exec-managerial,>50K
+1548,Female,43 ~ 47,Black,Never-married,HS-grad,Outlying-US(Guam-USVI-etc) & United-States,Private,Other-service,<=50K
+1549,Male,35 ~ 37,White,Married-civ-spouse,HS-grad,United-States,Private,Exec-managerial,>50K
