@@ -6,10 +6,10 @@ Python (re)implementation of several **l-diversity algorithms** for privacy-pres
 
 The following algorithms have been implemented and tested:
 
-- **[K-Member Repair Mechanism](#ref-1)** — l-diversity enforcement based on K-Member clustering.
-- **[ImSLD](#ref-2)** — Improved l-Diversity: Scalable Anonymization Approach.
-- **[Systematic](#ref-3)** — Systematic Clustering Method for l-Diversity.
-- **[UnitAnony](#ref-4)** — Fine-grained anonymization framework for better data utility.
+- **[K-Member Repair Mechanism](#ref-1)** — Constructs k-anonymous equivalence classes using K-Member clustering and enforces l-diversity through record swapping and EC merging while minimizing information loss.
+- **[ImSLD](#ref-2)** — Sorts records by their quasi-identifiers and sequentially merges equivalence classes until satisfy both k-anonymity and l-diversity. Local recoding is applied to each EC.
+- **[Systematic](#ref-3)** — A two-phase clustering-based anonymization approach that constructs k-anonymous clusters before enforcing l-diversity. The clusters violating the diversity constraint are dissolved, and their records are reassigned to satisfied clusters (satisfy both k-anonymity and l-diversity) by considering information loss and sensitive attribute diversity.
+- **[UnitAnony](#ref-4)** — Groups records with identical quasi-identifier values into units and explores generalization schemes through a lattice-based search. ECs satisfying both k-anonymity and l-diversity are retained and locally generalized, while unresolved units are processed under subsequent generalization schemes. Records that remain non-compliant after the lattice search are suppressed.
 
 ## Supported Privacy Models
 
