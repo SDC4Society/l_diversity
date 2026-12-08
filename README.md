@@ -21,7 +21,7 @@ The following algorithms have been implemented and tested:
 
 - Normalized Certainty Penalty ($NCP$)
 - Discernability Metric ($DM$)
-- Normalized Average Equivalence Class Size ($C_AVG$)
+- Normalized Average Equivalence Class Size ($C_{AVG}$)
 - Machine Learning Utility
 
 ## References
