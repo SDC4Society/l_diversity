@@ -13,9 +13,16 @@ The following algorithms have been implemented and tested:
 
 ## Supported Privacy Models
 
-- Distinct l-diversity
-- Entropy l-diversity
-- Recursive (c, l)-diversity
+- Distinct $l$-diversity
+- Entropy $l$-diversity
+- Recursive ($c$, $l$)-diversity
+
+## Supported Evaluation Metrics
+
+- Normalized Certainty Penalty ($NCP$)
+- Discernability Metric ($DM$)
+- Normalized Average Equivalence Class Size ($C_AVG$)
+- Machine Learning Utility
 
 ## References
 
