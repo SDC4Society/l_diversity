@@ -1,6 +1,6 @@
 # L-Diversity Algorithms
 
-Python (re)implementation of several **l-diversity algorithms** for privacy-preserving data publishing.
+Python (re)implementation of several **$l$-diversity algorithms** for privacy-preserving data publishing.
 
 ## Implemented Algorithms
 
